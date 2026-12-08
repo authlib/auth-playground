@@ -9,7 +9,7 @@ from authlib.integrations.requests_client import OAuth2Session
 class TokenSession(OAuth2Session):
     """Send every value of a repeated token request parameter.
 
-    Authlib 1.9.4 keeps only the last one (authlib issue #524).
+    Authlib keeps only the last one (authlib issue #524).
     """
 
     def _fetch_token(
