@@ -211,7 +211,7 @@ def test_a_refused_request_shows_the_response(
     assert "Response of the token endpoint" in res.text
     assert f"POST {iam_server.url}oauth/token" in res.text
     assert "400 BAD REQUEST" in res.text.upper()
-    assert "&#34;error&#34;: &#34;invalid_request&#34;" in res.text
+    assert "&#34;error&#34;: &#34;invalid_grant&#34;" in res.text
 
     res = testapp.get(res.request.url)
     assert "Response of the token endpoint" not in res.text
