@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "auth-playground"
+name = "auth-client-playground"
 version = "0.2.0b1"
 description = "Demonstration OpenID Connect Client"
 readme = "README.md"
@@ -33,10 +33,10 @@ granian = [
 ]
 
 [project.urls]
-repository = "https://github.com/authlib/auth-playground"
+repository = "https://github.com/authlib/auth-client-playground"
 
 [project.scripts]
-auth-playground = "auth_playground.cli:run"
+auth-client-playground = "auth_client_playground.cli:run"
 
 [dependency-groups]
 dev = [
@@ -55,14 +55,14 @@ release = [
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/auth_playground"]
+packages = ["src/auth_client_playground"]
 
 [tool.hatch.build]
 include = [
-    "src/auth_playground/**/*.py",
-    "src/auth_playground/templates/",
-    "src/auth_playground/static/",
-    "src/auth_playground/translations/",
+    "src/auth_client_playground/**/*.py",
+    "src/auth_client_playground/templates/",
+    "src/auth_client_playground/static/",
+    "src/auth_client_playground/translations/",
 ]
 
 exclude = [
@@ -72,7 +72,7 @@ exclude = [
 ]
 
 artifacts = [
-    "src/auth_playground/translations/*/LC_MESSAGES/*.mo",
+    "src/auth_client_playground/translations/*/LC_MESSAGES/*.mo",
 ]
 
 [tool.hatch.build.hooks.custom]
@@ -82,7 +82,7 @@ dependencies = [
 
 [tool.coverage.run]
 source = [
-    "auth_playground",
+    "auth_client_playground",
     "tests",
 ]
 omit = [".tox/*"]
@@ -181,7 +181,7 @@ runner = "uv-venv-lock-runner"
 dependency_groups = ["release"]
 uv_sync_flags = ["--all-extras"]
 commands = [
-    ["pyinstaller", "--log-level", "WARN", "auth-playground.spec"],
+    ["pyinstaller", "--log-level", "WARN", "auth-client-playground.spec"],
 ]
 
 [tool.pytest.ini_options]

@@ -7,9 +7,9 @@ import pytest
 import requests
 from joserfc.errors import InvalidClaimError
 
-from auth_playground.oauth import get_response_error
-from auth_playground.oauth import get_software_id
-from auth_playground.oauth import get_software_version
+from auth_client_playground.oauth import get_response_error
+from auth_client_playground.oauth import get_software_id
+from auth_client_playground.oauth import get_software_version
 from tests.fake_provider import http_response
 
 
@@ -410,7 +410,7 @@ def callback_without_openid(testapp, **parse_id_token):
     state = parse_qs(urlsplit(res.location).query)["state"][0]
     with (
         patch(
-            "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+            "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
             return_value={
                 "access_token": "a",
                 "token_type": "Bearer",
@@ -419,7 +419,7 @@ def callback_without_openid(testapp, **parse_id_token):
             },
         ),
         patch(
-            "auth_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
+            "auth_client_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
             **parse_id_token,
         ) as parse,
     ):

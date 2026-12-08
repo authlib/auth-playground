@@ -10,14 +10,14 @@ from joserfc.errors import InvalidClaimError
 from joserfc.errors import JoseError
 from joserfc.jwk import OctKey
 
-from auth_playground.client_key import generate_key
-from auth_playground.client_key import load_key
-from auth_playground.grants import JWT_BEARER
+from auth_client_playground.client_key import generate_key
+from auth_client_playground.client_key import load_key
+from auth_client_playground.grants import JWT_BEARER
 from tests.fake_provider import server_session
 
 SECRET = "a client secret that is long enough"
 
-FETCH = "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token"
+FETCH = "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token"
 TOKEN = {"access_token": "a", "token_type": "Bearer"}
 
 
@@ -233,7 +233,7 @@ def test_tokens_for_an_unknown_subject(secret_client):
 def test_the_id_token_signs_the_user_in(secret_client):
     """Test the user of the ID token is signed in."""
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
         return_value={"sub": "jane"},
     ):
         res, _fetch = request_tokens(
@@ -248,7 +248,7 @@ def test_the_id_token_signs_the_user_in(secret_client):
 def test_an_invalid_id_token_rejects_the_tokens(secret_client):
     """Test the tokens are not kept when the ID token is not valid."""
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
         side_effect=InvalidClaimError("iss"),
     ):
         res, _fetch = request_tokens(
@@ -265,7 +265,7 @@ def test_an_invalid_id_token_rejects_the_tokens(secret_client):
 def test_a_signing_failure_is_shown(secret_client):
     """Test the form is shown again when the assertion cannot be signed."""
     with patch(
-        "auth_playground.oauth.sign_assertion", side_effect=JoseError("bad key")
+        "auth_client_playground.oauth.sign_assertion", side_effect=JoseError("bad key")
     ):
         res, fetch = request_tokens(secret_client, subject="jane")
 
@@ -395,7 +395,7 @@ def test_the_preview_warns_about_a_missing_audience(secret_client):
     """Test the preview warns about a missing audience, even without token endpoint."""
     assertion = unsigned_jwt({"sub": "jane"})
     with patch(
-        "auth_playground.jwt_bearer.server_metadata",
+        "auth_client_playground.jwt_bearer.server_metadata",
         return_value={"issuer": "https://test.example.com"},
     ):
         text = preview(secret_client, source="paste", assertion=assertion)

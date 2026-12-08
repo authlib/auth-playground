@@ -1,4 +1,4 @@
-from auth_playground.specs import ServerSpecs
+from auth_client_playground.specs import ServerSpecs
 
 
 class TestServerSpecs:

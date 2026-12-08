@@ -4,7 +4,7 @@ from urllib.parse import urlsplit
 import pytest
 from werkzeug.middleware.proxy_fix import ProxyFix
 
-from auth_playground import create_app
+from auth_client_playground import create_app
 
 
 def get_redirect_uri(response):

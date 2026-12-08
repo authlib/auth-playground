@@ -7,14 +7,16 @@ from flask import session
 from flask_webtest import TestApp
 from flask_wtf.csrf import generate_csrf
 
-from auth_playground import create_app
+from auth_client_playground import create_app
 from tests.fake_provider import METADATA
 
 
 @pytest.fixture(autouse=True, scope="session")
 def babel_catalogs():
     cmd = CompileCatalog()
-    cmd.directory = os.path.dirname(__file__) + "/../src/auth_playground/translations"
+    cmd.directory = (
+        os.path.dirname(__file__) + "/../src/auth_client_playground/translations"
+    )
     cmd.statistics = True
     cmd.finalize_options()
     cmd.run()
@@ -24,9 +26,9 @@ def babel_catalogs():
 def iam_client(iam_server):
     """Create an OAuth client for testing."""
     client = iam_server.models.Client(
-        client_id="auth-playground-test",
+        client_id="auth-client-playground-test",
         client_secret="test-secret",
-        client_name="Auth Playground Test",
+        client_name="Auth Client Playground Test",
         client_uri="http://client.test",
         redirect_uris=[
             "http://client.test/authorize_callback",

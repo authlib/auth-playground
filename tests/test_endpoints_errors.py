@@ -4,8 +4,8 @@ from unittest.mock import patch
 import pytest
 import requests
 
-from auth_playground.endpoints import IssuerMismatchError
-from auth_playground.endpoints import fetch_server_metadata
+from auth_client_playground.endpoints import IssuerMismatchError
+from auth_client_playground.endpoints import fetch_server_metadata
 
 
 def test_fetch_server_metadata_oauth2_fallback():
@@ -104,7 +104,7 @@ def test_handle_fetch_metadata_errors(unconfigured_testapp, exception, message):
     form = unconfigured_testapp.get("/en/server/discover").forms["server-form"]
     form["issuer_url"] = "https://test.example.com"
     with patch(
-        "auth_playground.endpoints.fetch_server_metadata", side_effect=exception
+        "auth_client_playground.endpoints.fetch_server_metadata", side_effect=exception
     ):
         res = form.submit("discover")
 
@@ -138,7 +138,7 @@ def test_configure_client_refetches_metadata_when_missing(unconfigured_test_clie
     with unconfigured_test_client.session_transaction() as sess:
         sess["issuer_url"] = "https://test.example.com"
 
-    with patch("auth_playground.endpoints.load_server_metadata") as mock_load:
+    with patch("auth_client_playground.endpoints.load_server_metadata") as mock_load:
         mock_load.return_value = (
             {
                 "issuer": "https://test.example.com",
@@ -174,7 +174,7 @@ def test_playground_handles_metadata_fetch_exception(unconfigured_app):
     unconfigured_app.config["OAUTH_AUTH_SERVER"] = "https://test.example.com"
     test_client = unconfigured_app.test_client()
 
-    with patch("auth_playground.endpoints.fetch_server_metadata") as mock_fetch:
+    with patch("auth_client_playground.endpoints.fetch_server_metadata") as mock_fetch:
         mock_fetch.side_effect = Exception("Network error")
 
         res = test_client.get("/en/request/authorization_code")

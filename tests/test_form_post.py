@@ -4,7 +4,7 @@ from urllib.parse import urlsplit
 
 import pytest
 
-from auth_playground.forms import get_response_mode_choices
+from auth_client_playground.forms import get_response_mode_choices
 
 
 def authorization_response(iam_server, iam_client, user, test_client):
@@ -29,7 +29,7 @@ def test_form_post_is_labelled_when_not_advertised(app, metadata, label):
     """Test form_post is marked when the provider does not advertise it."""
     with (
         app.test_request_context(),
-        patch("auth_playground.forms.server_metadata", return_value=metadata),
+        patch("auth_client_playground.forms.server_metadata", return_value=metadata),
     ):
         labels = [str(choice.label) for choice in get_response_mode_choices()]
 

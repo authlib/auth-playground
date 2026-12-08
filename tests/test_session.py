@@ -1,4 +1,4 @@
-from auth_playground.session import ServerConfig
+from auth_client_playground.session import ServerConfig
 
 
 def test_server_config_display_name_oidc():

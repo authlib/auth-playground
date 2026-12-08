@@ -1,7 +1,7 @@
 from flask import g
 
-import auth_playground
-from auth_playground.session import ServerConfig
+import auth_client_playground
+from auth_client_playground.session import ServerConfig
 
 
 def test_server_config_not_reloaded_when_already_in_g(app, test_client):
@@ -34,5 +34,5 @@ def test_root_redirects_to_language_based_on_accept_language(unconfigured_app):
 def test_oauth_registry_outside_a_configured_request(unconfigured_app):
     """Test a registry is created when the request did not set one up."""
     with unconfigured_app.test_request_context():
-        assert not auth_playground.is_client_configured()
+        assert not auth_client_playground.is_client_configured()
         assert "oauth" in g

@@ -48,11 +48,11 @@ def test_password_grant_reads_the_id_token(testapp):
     """Test the user of the ID token is signed in."""
     with (
         patch(
-            "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+            "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
             return_value={"access_token": "a", "token_type": "Bearer", "id_token": "i"},
         ),
         patch(
-            "auth_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
+            "auth_client_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
             return_value={"sub": "jane"},
         ) as parse,
     ):
@@ -93,11 +93,11 @@ def test_password_grant_rejects_an_id_token_it_cannot_validate(testapp, error, m
     """Test the tokens are not kept when the ID token cannot be validated."""
     with (
         patch(
-            "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+            "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
             return_value={"access_token": "a", "token_type": "Bearer", "id_token": "i"},
         ),
         patch(
-            "auth_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
+            "auth_client_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
             side_effect=error,
         ),
     ):
@@ -114,7 +114,7 @@ def test_password_grant_rejects_an_id_token_it_cannot_validate(testapp, error, m
 def test_password_grant_sends_the_credentials_and_the_scope(testapp):
     """Test the username, the password and the scope go to the token request."""
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
         return_value={"access_token": "a", "token_type": "Bearer"},
     ) as fetch:
         request_tokens(

@@ -1,8 +1,8 @@
-# Auth Playground
+# Auth Client Playground
 
-[![Tests](https://github.com/authlib/auth-playground/actions/workflows/tests.yaml/badge.svg)](https://github.com/authlib/auth-playground/actions/workflows/tests.yaml)
-[![Docker](https://github.com/authlib/auth-playground/actions/workflows/publish-docker.yaml/badge.svg)](https://github.com/authlib/auth-playground/actions/workflows/publish-docker.yaml)
-[![Docker Image](https://ghcr-badge.egpl.dev/authlib/auth-playground/latest_tag?trim=major&label=latest)](https://github.com/authlib/auth-playground/pkgs/container/auth-playground)
+[![Tests](https://github.com/authlib/auth-client-playground/actions/workflows/tests.yaml/badge.svg)](https://github.com/authlib/auth-client-playground/actions/workflows/tests.yaml)
+[![Docker](https://github.com/authlib/auth-client-playground/actions/workflows/publish-docker.yaml/badge.svg)](https://github.com/authlib/auth-client-playground/actions/workflows/publish-docker.yaml)
+[![Docker Image](https://ghcr-badge.egpl.dev/authlib/auth-client-playground/latest_tag?trim=major&label=latest)](https://github.com/authlib/auth-client-playground/pkgs/container/auth-client-playground)
 
 A demonstration OAuth2 / OpenID Connect (OIDC) client application built with [Authlib](https://authlib.org).
 This project illustrates how to integrate with an identity provider for user authentication, registration, and consent management.
@@ -13,19 +13,19 @@ It can be used to play with the different interactions between clients and serve
 ### Using pip
 
 ```bash
-pip install auth-playground
+pip install auth-client-playground
 ```
 
 ### Using uv
 
 ```bash
-uv add auth-playground
+uv add auth-client-playground
 ```
 
 ### Using uvx
 
 ```bash
-uvx auth-playground
+uvx auth-client-playground
 ```
 
 ### Using Docker
@@ -33,14 +33,14 @@ uvx auth-playground
 Run the pre-built image from GitHub Container Registry:
 
 ```bash
-docker run -p 4000:4000 -e SECRET_KEY="your-secret-key" ghcr.io/authlib/auth-playground:latest
+docker run -p 4000:4000 -e SECRET_KEY="your-secret-key" ghcr.io/authlib/auth-client-playground:latest
 ```
 
 Or build locally:
 
 ```bash
-docker build -t auth-playground .
-docker run -p 4000:4000 -e SECRET_KEY="your-secret-key" auth-playground
+docker build -t auth-client-playground .
+docker run -p 4000:4000 -e SECRET_KEY="your-secret-key" auth-client-playground
 ```
 
 The image serves the application with [Granian](https://github.com/emmett-framework/granian).
@@ -49,13 +49,13 @@ For example, `GRANIAN_WORKERS=4` starts four worker processes.
 
 ## Running in production
 
-The `auth-playground` command uses the Flask development server.
+The `auth-client-playground` command uses the Flask development server.
 It is enough for local tests.
 For a public deployment, install the `granian` extra and serve the application with Granian:
 
 ```bash
-pip install "auth-playground[granian]"
-granian --interface wsgi --factory --host 0.0.0.0 --port 4000 --env-files .env auth_playground:create_app
+pip install "auth-client-playground[granian]"
+granian --interface wsgi --factory --host 0.0.0.0 --port 4000 --env-files .env auth_client_playground:create_app
 ```
 
 ## Configuration
@@ -144,7 +144,7 @@ http://localhost:4000/logout_callback
 ## Usage
 
 ```bash
-uv run auth-playground
+uv run auth-client-playground
 ```
 
 The application will be available at `http://localhost:4000`
@@ -177,7 +177,7 @@ They also check that commit messages follow [Conventional Commits](https://www.c
 ### Front-end dependencies
 
 The front-end dependencies are listed in `package.json` and pinned in `package-lock.json`.
-Their files are copied in `src/auth_playground/static/vendor` and committed, so Node is not needed to run or build the application.
+Their files are copied in `src/auth_client_playground/static/vendor` and committed, so Node is not needed to run or build the application.
 To update a dependency, install the new version and copy its files:
 
 ```bash

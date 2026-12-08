@@ -69,7 +69,7 @@ def test_fixed_server_without_client_shows_client_page(unconfigured_app):
     unconfigured_app.config["OAUTH_AUTH_SERVER"] = "https://env-configured.example.com"
     test_client = unconfigured_app.test_client()
 
-    with patch("auth_playground.endpoints.load_server_metadata"):
+    with patch("auth_client_playground.endpoints.load_server_metadata"):
         res = test_client.get("/en/client", follow_redirects=True)
 
     assert res.status_code == 200
@@ -224,7 +224,7 @@ def test_switch_link_hidden_when_env_configured(app, iam_server, iam_client):
     app.config["OAUTH_CLIENT_ID"] = iam_client.client_id
     app.config["OAUTH_CLIENT_SECRET"] = iam_client.client_secret
 
-    from auth_playground import setup_oauth
+    from auth_client_playground import setup_oauth
 
     setup_oauth(app)
 
@@ -262,7 +262,7 @@ def submit_server_form(testapp, issuer_url):
     """Submit the provider URL form with a mocked metadata endpoint."""
     form = testapp.get("/en/server/discover").forms["server-form"]
     form["issuer_url"] = issuer_url
-    with patch("auth_playground.endpoints.fetch_server_metadata") as mock_fetch:
+    with patch("auth_client_playground.endpoints.fetch_server_metadata") as mock_fetch:
         mock_fetch.return_value = ({"issuer": issuer_url.rstrip("/")}, "oidc")
         return form.submit("discover"), mock_fetch
 
@@ -325,7 +325,7 @@ def test_configure_server_stores_metadata(unconfigured_testapp):
 
 def test_configure_server_from_url_path(unconfigured_test_client):
     """Test that a provider domain in the URL path is loaded over HTTPS."""
-    with patch("auth_playground.endpoints.fetch_server_metadata") as mock_fetch:
+    with patch("auth_client_playground.endpoints.fetch_server_metadata") as mock_fetch:
         mock_fetch.return_value = ({"issuer": "https://auth.example.com"}, "oidc")
         res = unconfigured_test_client.get("/en/server/auth.example.com/")
 
@@ -336,7 +336,7 @@ def test_configure_server_from_url_path(unconfigured_test_client):
 
 def test_configure_server_from_url_path_with_scheme(unconfigured_test_client):
     """Test that a provider URL with a scheme in the URL path is kept as is."""
-    with patch("auth_playground.endpoints.fetch_server_metadata") as mock_fetch:
+    with patch("auth_client_playground.endpoints.fetch_server_metadata") as mock_fetch:
         mock_fetch.return_value = ({"issuer": "http://localhost:5000"}, "oidc")
         res = unconfigured_test_client.get("/en/server/http://localhost:5000")
 
@@ -400,7 +400,7 @@ def test_a_provider_link_does_not_replace_the_provider(unconfigured_test_client)
         }
         sess["token"] = {"access_token": "a"}
 
-    with patch("auth_playground.endpoints.fetch_server_metadata") as mock_fetch:
+    with patch("auth_client_playground.endpoints.fetch_server_metadata") as mock_fetch:
         res = unconfigured_test_client.get("/en/server/other.example.com")
 
     mock_fetch.assert_not_called()
@@ -435,7 +435,7 @@ def test_provider_without_issuer(unconfigured_test_client):
 def test_failed_provider_load_shows_the_error_in_the_form(unconfigured_test_client):
     """Test the reason a provider cannot be loaded is shown under its URL."""
     with patch(
-        "auth_playground.endpoints.fetch_server_metadata",
+        "auth_client_playground.endpoints.fetch_server_metadata",
         side_effect=requests.exceptions.ConnectionError(),
     ):
         res = unconfigured_test_client.get("/en/server/unreachable.example.com")

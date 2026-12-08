@@ -81,7 +81,7 @@ def test_authorize_callback_rejects_an_invalid_id_token(
     res = test_client.get("/authorize")
     res = iam_server.test_client.get(res.location)
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
         side_effect=InvalidClaimError("nonce"),
     ):
         res = test_client.get(res.location, follow_redirects=True)
@@ -101,7 +101,7 @@ def test_authorize_callback_reports_an_unreachable_provider(
     res = test_client.get("/authorize")
     res = iam_server.test_client.get(res.location)
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
         side_effect=requests.ConnectionError("Connection refused"),
     ):
         res = test_client.get(res.location, follow_redirects=True)
@@ -136,7 +136,7 @@ def test_authorize_callback_reports_an_unusable_response(
     res = test_client.get("/authorize")
     res = iam_server.test_client.get(res.location)
     with patch(
-        f"auth_playground.oauth_client.PlaygroundOAuth2App.{target}",
+        f"auth_client_playground.oauth_client.PlaygroundOAuth2App.{target}",
         side_effect=error,
     ):
         res = test_client.get(res.location, follow_redirects=True)
@@ -258,7 +258,7 @@ def test_authenticated_user_can_access_index(iam_server, iam_client, user, test_
 
     res = test_client.get("/en/tokens", follow_redirects=True)
     assert res.status_code == 200
-    assert b"Auth Playground" in res.data
+    assert b"Auth Client Playground" in res.data
 
 
 def test_login_with_prompt_login(iam_server, iam_client, user, test_client):
@@ -282,7 +282,7 @@ def test_tos_route(iam_server, iam_client, user, test_client):
 
     res = test_client.get("/en/tos")
     assert res.status_code == 200
-    assert b"Auth Playground" in res.data
+    assert b"Auth Client Playground" in res.data
 
 
 def test_policy_route(iam_server, iam_client, user, test_client):
@@ -296,7 +296,7 @@ def test_policy_route(iam_server, iam_client, user, test_client):
 
     res = test_client.get("/en/policy")
     assert res.status_code == 200
-    assert b"Auth Playground" in res.data
+    assert b"Auth Client Playground" in res.data
 
 
 def test_refresh_token_form_displays_when_refresh_token_present(test_client):
@@ -498,7 +498,7 @@ def test_refresh_with_an_invalid_id_token(
     with (
         refresh_response(new_token),
         patch(
-            "auth_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
+            "auth_client_playground.oauth_client.PlaygroundOAuth2App.parse_id_token",
             side_effect=error,
         ),
     ):

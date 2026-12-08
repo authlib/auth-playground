@@ -1,10 +1,10 @@
 import pytest
 from flask import session
 
-from auth_playground.oauth import http_message
-from auth_playground.oauth import keep_failure
-from auth_playground.pages import GRANT_FORM_DATA
-from auth_playground.pages import REJECTED_RESPONSE
+from auth_client_playground.oauth import http_message
+from auth_client_playground.oauth import keep_failure
+from auth_client_playground.pages import GRANT_FORM_DATA
+from auth_client_playground.pages import REJECTED_RESPONSE
 from tests.fake_provider import http_response
 from tests.fake_provider import server_session
 

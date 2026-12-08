@@ -7,10 +7,10 @@ import pytest
 from authlib.oauth2.rfc7636 import create_s256_code_challenge
 from flask import g
 
-from auth_playground.authorization import DEFAULT_SCOPE
-from auth_playground.authorization import parse_extra_params
-from auth_playground.forms import DynamicRegistrationForm
-from auth_playground.forms import disable_for_public_client
+from auth_client_playground.authorization import DEFAULT_SCOPE
+from auth_client_playground.authorization import parse_extra_params
+from auth_client_playground.forms import DynamicRegistrationForm
+from auth_client_playground.forms import disable_for_public_client
 from tests.fake_provider import METADATA
 from tests.fake_provider import http_response
 from tests.fake_provider import server_session

@@ -9,7 +9,7 @@ def create_mo_files():
 
     cmd = CompileCatalog()
     cmd.directory = os.path.join(
-        os.path.dirname(__file__), "src", "auth_playground", "translations"
+        os.path.dirname(__file__), "src", "auth_client_playground", "translations"
     )
     cmd.statistics = True
     cmd.finalize_options()

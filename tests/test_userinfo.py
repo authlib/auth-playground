@@ -163,7 +163,7 @@ def test_userinfo_with_an_invalid_signed_response(
     form = userinfo_form(testapp)
 
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.userinfo",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.userinfo",
         side_effect=error,
     ):
         res = form.submit("userinfo").maybe_follow()
@@ -189,7 +189,7 @@ def test_userinfo_response_that_is_not_a_json_object(
     form = userinfo_form(testapp)
 
     with patch(
-        "auth_playground.oauth_client.TokenSession.send",
+        "auth_client_playground.oauth_client.TokenSession.send",
         return_value=provider_response(200, body),
     ):
         res = form.submit("userinfo").maybe_follow()
@@ -208,7 +208,7 @@ def test_userinfo_shows_the_www_authenticate_error(
     form = userinfo_form(testapp)
 
     with patch(
-        "auth_playground.oauth_client.TokenSession.send",
+        "auth_client_playground.oauth_client.TokenSession.send",
         return_value=provider_response(401, b"", {"WWW-Authenticate": header}),
     ):
         res = form.submit("userinfo").maybe_follow()
@@ -289,7 +289,7 @@ def test_userinfo_with_an_unreachable_provider(iam_server, iam_client, user, tes
     form = userinfo_form(testapp)
 
     with patch(
-        "auth_playground.oauth_client.TokenSession.send",
+        "auth_client_playground.oauth_client.TokenSession.send",
         side_effect=requests.ConnectionError("Connection refused"),
     ):
         res = form.submit("userinfo").maybe_follow()

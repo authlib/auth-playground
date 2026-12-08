@@ -123,7 +123,7 @@ jobs:
         run: |
           git diff --no-ext-diff --cached --exit-code \
             -I '^"POT-Creation-Date:' -I '^"Generated-By:' -I '^#[:,]' \
-            -- src/auth_playground/translations/messages.pot || {
+            -- src/auth_client_playground/translations/messages.pot || {
             echo "The translation catalog is not up to date."
             echo "See the Translations section in README.md to update it."
             exit 1
@@ -140,8 +140,8 @@ jobs:
         run: |
           npm ci
           npm run vendor
-          if [ -n "$(git status --porcelain -- src/auth_playground/static/vendor)" ]; then
-            git status --short -- src/auth_playground/static/vendor
+          if [ -n "$(git status --porcelain -- src/auth_client_playground/static/vendor)" ]; then
+            git status --short -- src/auth_client_playground/static/vendor
             echo "The vendored files do not match package-lock.json."
             echo "Run 'npm ci && npm run vendor' and commit the result."
             exit 1
@@ -162,10 +162,10 @@ jobs:
         run: |
           export TZ=UTC
           uv sync --group release --no-dev
-          uv run pyinstaller auth-playground.spec
+          uv run pyinstaller auth-client-playground.spec
       - name: Test binary
         run: |
-          SECRET_KEY="test-secret-key-for-ci" FLASK_DEBUG="False" ./dist/auth-playground &
+          SECRET_KEY="test-secret-key-for-ci" FLASK_DEBUG="False" ./dist/auth-client-playground &
           pid=$!
           trap 'kill $pid' EXIT
 
@@ -189,7 +189,7 @@ jobs:
           context: .
           push: false
           load: true
-          tags: auth-playground:test
+          tags: auth-client-playground:test
           cache-from: type=gha
           cache-to: type=gha,mode=max
       - name: Test Docker image
@@ -197,7 +197,7 @@ jobs:
           docker run -d --name test-app -p 4000:4000 \
             -e SECRET_KEY="test-secret-key-for-ci" \
             -e FLASK_DEBUG="False" \
-            auth-playground:test
+            auth-client-playground:test
 
           timeout 30 sh -c 'until docker inspect --format="{{.State.Health.Status}}" test-app | grep -q "healthy"; do sleep 1; done' || {
             echo "Container failed to become healthy"

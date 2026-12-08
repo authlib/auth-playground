@@ -1,6 +1,6 @@
 from flask.sessions import SecureCookieSession
 
-from auth_playground.session import ServerConfig
+from auth_client_playground.session import ServerConfig
 
 
 def test_server_config_save_keeps_session_unmodified():

@@ -2,7 +2,7 @@ from unittest.mock import patch
 
 import pytest
 
-from auth_playground.oauth import response_grant_types
+from auth_client_playground.oauth import response_grant_types
 from tests.fake_provider import server_session
 
 

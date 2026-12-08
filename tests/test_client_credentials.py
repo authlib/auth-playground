@@ -5,11 +5,11 @@ import pytest
 import requests
 from authlib.integrations.base_client import OAuthError
 
-from auth_playground.grants import GRANTS
-from auth_playground.oauth_client import TokenSession
-from auth_playground.pages import GRANT_FORMS
-from auth_playground.preview import RequestPreview
-from auth_playground.token_request import client_auth_preview
+from auth_client_playground.grants import GRANTS
+from auth_client_playground.oauth_client import TokenSession
+from auth_client_playground.pages import GRANT_FORMS
+from auth_client_playground.preview import RequestPreview
+from auth_client_playground.token_request import client_auth_preview
 from tests.fake_provider import server_session
 
 
@@ -53,7 +53,7 @@ def test_client_credentials_replaces_the_user_tokens(iam_server, iam_client, tes
 def test_client_credentials_sends_scope_and_extra_params(testapp):
     """Test the scope and the extra parameters go to the token request."""
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
         return_value={"access_token": "a", "token_type": "Bearer"},
     ) as fetch:
         request_tokens(
@@ -74,7 +74,7 @@ def test_client_credentials_sends_scope_and_extra_params(testapp):
 def test_client_credentials_shows_the_provider_error(testapp):
     """Test the error of the provider is shown with the form."""
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
         side_effect=OAuthError(error="unauthorized_client", description="Nope"),
     ):
         res = request_tokens(testapp, other_scopes="api:read").follow()
@@ -93,7 +93,7 @@ def test_client_credentials_shows_the_provider_error(testapp):
 def test_client_credentials_shows_request_errors(testapp, error, message):
     """Test a failure to reach or read the token endpoint is shown with the form."""
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
         side_effect=error,
     ):
         res = request_tokens(testapp).follow()
@@ -324,7 +324,7 @@ def test_client_credentials_shows_http_errors(testapp):
     response.json.side_effect = requests.JSONDecodeError("Expecting value", "", 0)
     error = requests.HTTPError("502 Server Error: Bad Gateway", response=response)
     with patch(
-        "auth_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
+        "auth_client_playground.oauth_client.PlaygroundOAuth2App.fetch_access_token",
         side_effect=error,
     ):
         res = request_tokens(testapp).follow()

@@ -9,12 +9,12 @@ from flask_webtest import TestApp
 from joserfc import jwk
 from joserfc import jwt
 
-from auth_playground import client_key
-from auth_playground import create_app
-from auth_playground import env_signing_alg
-from auth_playground.client_key import InvalidKeyError
-from auth_playground.endpoints import load_server_metadata
-from auth_playground.session import ServerConfig
+from auth_client_playground import client_key
+from auth_client_playground import create_app
+from auth_client_playground import env_signing_alg
+from auth_client_playground.client_key import InvalidKeyError
+from auth_client_playground.endpoints import load_server_metadata
+from auth_client_playground.session import ServerConfig
 from tests.fake_provider import METADATA
 from tests.fake_provider import http_response
 from tests.fake_provider import server_session
@@ -567,7 +567,7 @@ def test_env_client_signs_with_an_advertised_algorithm(unconfigured_app):
     }
     with (
         patch(
-            "auth_playground.endpoints.fetch_server_metadata",
+            "auth_client_playground.endpoints.fetch_server_metadata",
             return_value=(metadata, None),
         ),
         unconfigured_app.test_request_context(),
@@ -620,8 +620,8 @@ def keyed_client(iam_server):
     """Register a private_key_jwt client at the provider, with its public key."""
     data = client_key.generate_key("ES256")
     client = iam_server.models.Client(
-        client_id="auth-playground-keyed",
-        client_name="Auth Playground Keyed",
+        client_id="auth-client-playground-keyed",
+        client_name="Auth Client Playground Keyed",
         redirect_uris=["http://client.test/authorize_callback"],
         grant_types=["password"],
         response_types=["code"],

@@ -44,4 +44,4 @@ EXPOSE 4000
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
     CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:4000/').read()" || exit 1
 
-CMD ["granian", "--factory", "auth_playground:create_app"]
+CMD ["granian", "--factory", "auth_client_playground:create_app"]
