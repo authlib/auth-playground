@@ -181,7 +181,7 @@ Their files are copied in `src/auth_client_playground/static/vendor` and committ
 To update a dependency, install the new version and copy its files:
 
 ```bash
-npm install @anyblades/blades@3.1.1
+npm install @sveti/blades@3.1.4
 npm run vendor
 ```
 
