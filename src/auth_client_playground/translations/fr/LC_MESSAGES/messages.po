@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-08 12:37+0100\n"
+"POT-Creation-Date: 2026-12-08 14:36+0100\n"
 "PO-Revision-Date: 2025-10-28 17:51+0100\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: fr\n"
@@ -112,9 +112,9 @@ msgstr "Un fournisseur est déjà configuré. Changez-le pour en utiliser un aut
 #: src/auth_client_playground/oauth.py:168
 #: src/auth_client_playground/oauth.py:372
 #: src/auth_client_playground/oauth.py:637
-#: src/auth_client_playground/oauth.py:835
-#: src/auth_client_playground/oauth.py:911
-#: src/auth_client_playground/oauth.py:975
+#: src/auth_client_playground/oauth.py:837
+#: src/auth_client_playground/oauth.py:913
+#: src/auth_client_playground/oauth.py:977
 msgid "Invalid request"
 msgstr "Requête invalide"
 
@@ -264,7 +264,7 @@ msgid "Paste the private key of the client."
 msgstr "Collez la clé privée du client."
 
 #: src/auth_client_playground/forms.py:557
-#: src/auth_client_playground/forms.py:1185
+#: src/auth_client_playground/forms.py:1188
 #: src/auth_client_playground/templates/configure_client.html:37
 msgid "Client ID:"
 msgstr "ID du client :"
@@ -277,61 +277,61 @@ msgstr "L'ID du client est requis"
 msgid "Client ID must be between 1 and 255 characters"
 msgstr "L'ID du client doit contenir entre 1 et 255 caractères"
 
-#: src/auth_client_playground/forms.py:569
-#: src/auth_client_playground/forms.py:630
+#: src/auth_client_playground/forms.py:572
+#: src/auth_client_playground/forms.py:633
 #: src/auth_client_playground/templates/configure_client.html:41
 msgid "Token endpoint authentication:"
 msgstr "Authentification à l'endpoint de jetons :"
 
-#: src/auth_client_playground/forms.py:572
+#: src/auth_client_playground/forms.py:575
 msgid "How the client proves its identity to the token endpoint."
 msgstr "Comment le client prouve son identité à l'endpoint de jetons."
 
-#: src/auth_client_playground/forms.py:576
+#: src/auth_client_playground/forms.py:579
 msgid "Client secret:"
 msgstr "Secret du client :"
 
-#: src/auth_client_playground/forms.py:577
+#: src/auth_client_playground/forms.py:580
 msgid "Leave empty for a public client."
 msgstr "Laissez vide pour un client public."
 
-#: src/auth_client_playground/forms.py:589
+#: src/auth_client_playground/forms.py:592
 msgid "Complete configuration"
 msgstr "Terminer la configuration"
 
-#: src/auth_client_playground/forms.py:608
+#: src/auth_client_playground/forms.py:611
 msgid "This authentication method needs a client secret."
 msgstr "Cette méthode d'authentification nécessite un secret client."
 
-#: src/auth_client_playground/forms.py:614
+#: src/auth_client_playground/forms.py:617
 msgid "A public client has no secret. Leave the secret empty."
 msgstr "Un client public n'a pas de secret. Laissez le secret vide."
 
-#: src/auth_client_playground/forms.py:622
+#: src/auth_client_playground/forms.py:625
 msgid "Client type:"
 msgstr "Type de client :"
 
-#: src/auth_client_playground/forms.py:624
+#: src/auth_client_playground/forms.py:627
 msgid "Confidential, with a secret or a key"
 msgstr "Confidentiel, avec un secret ou une clé"
 
-#: src/auth_client_playground/forms.py:625
+#: src/auth_client_playground/forms.py:628
 msgid "Public, without a secret, with PKCE"
 msgstr "Public, sans secret, avec PKCE"
 
-#: src/auth_client_playground/forms.py:633
+#: src/auth_client_playground/forms.py:636
 msgid "A public client uses none."
 msgstr "Un client public utilise none."
 
-#: src/auth_client_playground/forms.py:647
+#: src/auth_client_playground/forms.py:650
 msgid "Public key sent to the provider:"
 msgstr "Clé publique envoyée au fournisseur :"
 
-#: src/auth_client_playground/forms.py:649
+#: src/auth_client_playground/forms.py:652
 msgid "jwks: the key goes in the registration request"
 msgstr "jwks : la clé est dans la requête d'enregistrement"
 
-#: src/auth_client_playground/forms.py:653
+#: src/auth_client_playground/forms.py:656
 msgid ""
 "jwks_uri: the provider downloads the key from the playground, which must "
 "be reachable from the provider"
@@ -339,75 +339,75 @@ msgstr ""
 "jwks_uri : le fournisseur télécharge la clé depuis le playground, qui "
 "doit lui être accessible"
 
-#: src/auth_client_playground/forms.py:665
+#: src/auth_client_playground/forms.py:668
 msgid "Grant types to register:"
 msgstr "Types de grant à enregistrer :"
 
-#: src/auth_client_playground/forms.py:673
+#: src/auth_client_playground/forms.py:676
 msgid "Initial access token:"
 msgstr "Jeton d'accès initial :"
 
-#: src/auth_client_playground/forms.py:676
+#: src/auth_client_playground/forms.py:679
 msgid "Leave empty if not required"
 msgstr "Laisser vide si non requis"
 
-#: src/auth_client_playground/forms.py:680
+#: src/auth_client_playground/forms.py:683
 msgid "Register client"
 msgstr "Enregistrer le client"
 
-#: src/auth_client_playground/forms.py:698
+#: src/auth_client_playground/forms.py:701
 msgid "Choose at least one grant type."
 msgstr "Choisissez au moins un type de grant."
 
-#: src/auth_client_playground/forms.py:704
+#: src/auth_client_playground/forms.py:707
 msgid "Change provider"
 msgstr "Changer de fournisseur"
 
-#: src/auth_client_playground/forms.py:710
+#: src/auth_client_playground/forms.py:713
 msgid "Unregister client"
 msgstr "Désinscrire le client"
 
-#: src/auth_client_playground/forms.py:716
+#: src/auth_client_playground/forms.py:719
 msgid "Log out here"
 msgstr "Se déconnecter ici"
 
-#: src/auth_client_playground/forms.py:722
+#: src/auth_client_playground/forms.py:725
 msgid "Change client"
 msgstr "Changer de client"
 
-#: src/auth_client_playground/forms.py:729
+#: src/auth_client_playground/forms.py:732
 msgid "Disabled"
 msgstr "Désactivé"
 
-#: src/auth_client_playground/forms.py:744
+#: src/auth_client_playground/forms.py:747
 msgid "Default (query)"
 msgstr "Par défaut (query)"
 
-#: src/auth_client_playground/forms.py:799
+#: src/auth_client_playground/forms.py:802
 msgid "Scopes:"
 msgstr "Portées :"
 
-#: src/auth_client_playground/forms.py:802
+#: src/auth_client_playground/forms.py:805
 msgid "Select the scopes to request from the authorization server."
 msgstr "Sélectionnez les portées à demander au serveur d'autorisation."
 
-#: src/auth_client_playground/forms.py:830
+#: src/auth_client_playground/forms.py:833
 msgid "Other scopes:"
 msgstr "Autres portées :"
 
-#: src/auth_client_playground/forms.py:831
+#: src/auth_client_playground/forms.py:834
 msgid "Space-separated, sent as they are."
 msgstr "Séparées par des espaces, envoyées telles quelles."
 
-#: src/auth_client_playground/forms.py:835
+#: src/auth_client_playground/forms.py:838
 msgid "Extra parameters:"
 msgstr "Paramètres supplémentaires :"
 
-#: src/auth_client_playground/forms.py:836
+#: src/auth_client_playground/forms.py:839
 msgid "One name=value per line, added to the request as they are."
 msgstr "Un nom=valeur par ligne, ajoutés tels quels à la requête."
 
-#: src/auth_client_playground/forms.py:849
+#: src/auth_client_playground/forms.py:852
 #, python-brace-format
 msgid ""
 "Each line must be name=value, with a parameter the playground does not "
@@ -416,22 +416,22 @@ msgstr ""
 "Chaque ligne doit être de la forme nom=valeur, avec un paramètre que le "
 "playground ne fixe pas lui-même : {errors}"
 
-#: src/auth_client_playground/forms.py:861
+#: src/auth_client_playground/forms.py:864
 #: src/auth_client_playground/templates/_tokens.html:18
 msgid "PKCE:"
 msgstr "PKCE :"
 
-#: src/auth_client_playground/forms.py:865
+#: src/auth_client_playground/forms.py:868
 msgid "Sends a code_challenge here, and the code_verifier with the token request."
 msgstr ""
 "Envoie un code_challenge ici, et le code_verifier avec la requête de "
 "jetons."
 
-#: src/auth_client_playground/forms.py:871
+#: src/auth_client_playground/forms.py:874
 msgid "Response mode:"
 msgstr "Mode de réponse :"
 
-#: src/auth_client_playground/forms.py:875
+#: src/auth_client_playground/forms.py:878
 msgid ""
 "form_post: the provider posts the response to the playground, instead of "
 "putting it in the URL."
@@ -439,28 +439,28 @@ msgstr ""
 "form_post : le fournisseur envoie la réponse au playground par un POST, "
 "au lieu de la mettre dans l'URL."
 
-#: src/auth_client_playground/forms.py:881
+#: src/auth_client_playground/forms.py:884
 msgid "Prompt:"
 msgstr "Invite :"
 
-#: src/auth_client_playground/forms.py:883
+#: src/auth_client_playground/forms.py:886
 msgid "What the provider shows to the user."
 msgstr "Ce que le fournisseur montre à l'utilisateur."
 
-#: src/auth_client_playground/forms.py:887
-#: src/auth_client_playground/forms.py:1200
+#: src/auth_client_playground/forms.py:890
+#: src/auth_client_playground/forms.py:1203
 msgid "UI locales:"
 msgstr "Langues de l'interface :"
 
-#: src/auth_client_playground/forms.py:890
+#: src/auth_client_playground/forms.py:893
 msgid "Preferred language for the authentication UI."
 msgstr "Langue préférée pour l'interface d'authentification."
 
-#: src/auth_client_playground/forms.py:894
+#: src/auth_client_playground/forms.py:897
 msgid "Max age (seconds):"
 msgstr "Âge maximum (secondes) :"
 
-#: src/auth_client_playground/forms.py:897
+#: src/auth_client_playground/forms.py:900
 msgid ""
 "Maximum authentication age. 0 forces re-authentication and refreshes "
 "auth_time."
@@ -468,11 +468,11 @@ msgstr ""
 "Âge maximum de l'authentification. 0 force la réauthentification et met à"
 " jour auth_time."
 
-#: src/auth_client_playground/forms.py:902
+#: src/auth_client_playground/forms.py:905
 msgid "ACR values:"
 msgstr "Valeurs ACR :"
 
-#: src/auth_client_playground/forms.py:904
+#: src/auth_client_playground/forms.py:907
 msgid ""
 "Requested authentication context classes, space-separated (step-up "
 "authentication)."
@@ -480,94 +480,94 @@ msgstr ""
 "Classes de contexte d'authentification demandées, séparées par des "
 "espaces (authentification renforcée)."
 
-#: src/auth_client_playground/forms.py:909
+#: src/auth_client_playground/forms.py:912
 msgid "Login hint:"
 msgstr "Indice de connexion :"
 
-#: src/auth_client_playground/forms.py:910
+#: src/auth_client_playground/forms.py:913
 msgid "Identifier to pre-fill on the provider's login screen."
 msgstr "Identifiant à pré-remplir sur l'écran de connexion du fournisseur."
 
-#: src/auth_client_playground/forms.py:914
+#: src/auth_client_playground/forms.py:917
 msgid "Claims (JSON):"
 msgstr "Claims (JSON) :"
 
-#: src/auth_client_playground/forms.py:916
+#: src/auth_client_playground/forms.py:919
 msgid "Specific claims to request, as an OIDC claims JSON object (advanced)."
 msgstr ""
 "Claims spécifiques à demander, sous forme d'objet JSON claims OIDC "
 "(avancé)."
 
-#: src/auth_client_playground/forms.py:921
+#: src/auth_client_playground/forms.py:924
 msgid "Authorization request"
 msgstr "Requête d'autorisation"
 
-#: src/auth_client_playground/forms.py:923
+#: src/auth_client_playground/forms.py:926
 msgid "Sign in"
 msgstr "Se connecter"
 
-#: src/auth_client_playground/forms.py:935
+#: src/auth_client_playground/forms.py:938
 msgid "Claims must be a JSON object."
 msgstr "Les claims doivent être un objet JSON."
 
-#: src/auth_client_playground/forms.py:946
-#: src/auth_client_playground/forms.py:971
-#: src/auth_client_playground/forms.py:1107
+#: src/auth_client_playground/forms.py:949
+#: src/auth_client_playground/forms.py:974
+#: src/auth_client_playground/forms.py:1110
 msgid "Token request"
 msgstr "Requête de jetons"
 
-#: src/auth_client_playground/forms.py:948
-#: src/auth_client_playground/forms.py:973
-#: src/auth_client_playground/forms.py:1112
+#: src/auth_client_playground/forms.py:951
+#: src/auth_client_playground/forms.py:976
+#: src/auth_client_playground/forms.py:1115
 #: src/auth_client_playground/templates/request.html:5
 msgid "Request tokens"
 msgstr "Demander des jetons"
 
-#: src/auth_client_playground/forms.py:959
+#: src/auth_client_playground/forms.py:962
 msgid "Username:"
 msgstr "Nom d'utilisateur :"
 
-#: src/auth_client_playground/forms.py:964
+#: src/auth_client_playground/forms.py:967
 msgid "Password:"
 msgstr "Mot de passe :"
 
-#: src/auth_client_playground/forms.py:990
+#: src/auth_client_playground/forms.py:993
 #, python-brace-format
 msgid "Sign with the client key: {alg}"
 msgstr "Signer avec la clé du client : {alg}"
 
-#: src/auth_client_playground/forms.py:994
+#: src/auth_client_playground/forms.py:997
 msgid "Sign with the client key: this client has none."
 msgstr "Signer avec la clé du client : ce client n'en a pas."
 
-#: src/auth_client_playground/forms.py:996
+#: src/auth_client_playground/forms.py:999
 #, python-brace-format
 msgid "Sign with the client secret: {alg}"
 msgstr "Signer avec le secret du client : {alg}"
 
-#: src/auth_client_playground/forms.py:1000
+#: src/auth_client_playground/forms.py:1003
 msgid "Sign with the client secret: this client has none."
 msgstr "Signer avec le secret du client : ce client n'en a pas."
 
-#: src/auth_client_playground/forms.py:1012
+#: src/auth_client_playground/forms.py:1015
 msgid "Paste an assertion issued elsewhere"
 msgstr "Coller une assertion émise ailleurs"
 
-#: src/auth_client_playground/forms.py:1037
+#: src/auth_client_playground/forms.py:1040
 #, python-brace-format
 msgid "{url} (issuer)"
 msgstr "{url} (issuer)"
 
-#: src/auth_client_playground/forms.py:1041
+#: src/auth_client_playground/forms.py:1044
 #, python-brace-format
 msgid "{url} (token endpoint)"
 msgstr "{url} (endpoint de jetons)"
 
-#: src/auth_client_playground/forms.py:1053
+#: src/auth_client_playground/forms.py:1056
 msgid "Assertion:"
 msgstr "Assertion :"
 
-#: src/auth_client_playground/forms.py:1058
+#: src/auth_client_playground/forms.py:1061
 msgid ""
 "A client gets a key with private_key_jwt, and a secret with the other "
 "confidential methods."
@@ -575,11 +575,11 @@ msgstr ""
 "Un client a une clé avec private_key_jwt, et un secret avec les autres "
 "méthodes confidentielles."
 
-#: src/auth_client_playground/forms.py:1063
+#: src/auth_client_playground/forms.py:1066
 msgid "Assertion (JWT):"
 msgstr "Assertion (JWT) :"
 
-#: src/auth_client_playground/forms.py:1065
+#: src/auth_client_playground/forms.py:1068
 msgid ""
 "Sent as is. The playground only decodes it, it does not check the "
 "signature."
@@ -587,121 +587,121 @@ msgstr ""
 "Envoyée telle quelle. Le playground la décode seulement, il ne vérifie "
 "pas la signature."
 
-#: src/auth_client_playground/forms.py:1076
+#: src/auth_client_playground/forms.py:1079
 msgid "Subject (sub):"
 msgstr "Sujet (sub) :"
 
-#: src/auth_client_playground/forms.py:1079
+#: src/auth_client_playground/forms.py:1082
 msgid "Who the tokens are for. Filled with the sub of the signed-in user."
 msgstr ""
 "À qui sont destinés les jetons. Rempli avec le sub de l'utilisateur "
 "connecté."
 
-#: src/auth_client_playground/forms.py:1084
+#: src/auth_client_playground/forms.py:1087
 msgid "Issuer (iss):"
 msgstr "Émetteur (iss) :"
 
-#: src/auth_client_playground/forms.py:1086
+#: src/auth_client_playground/forms.py:1089
 msgid "The client ID, unless another party issues the assertion."
 msgstr "L'ID du client, sauf si un tiers émet l'assertion."
 
-#: src/auth_client_playground/forms.py:1089
+#: src/auth_client_playground/forms.py:1092
 msgid "Audience (aud):"
 msgstr "Audience (aud) :"
 
-#: src/auth_client_playground/forms.py:1092
+#: src/auth_client_playground/forms.py:1095
 msgid "Per RFC 10070 §4, both are allowed for a grant."
 msgstr "Selon la RFC 10070 §4, les deux valeurs sont acceptées pour un grant."
 
-#: src/auth_client_playground/forms.py:1095
+#: src/auth_client_playground/forms.py:1098
 msgid "Lifetime (seconds):"
 msgstr "Durée de vie (secondes) :"
 
-#: src/auth_client_playground/forms.py:1097
+#: src/auth_client_playground/forms.py:1100
 msgid "From now to exp."
 msgstr "De maintenant jusqu'à exp."
 
-#: src/auth_client_playground/forms.py:1101
+#: src/auth_client_playground/forms.py:1104
 msgid "Extra claims:"
 msgstr "Claims supplémentaires :"
 
-#: src/auth_client_playground/forms.py:1102
+#: src/auth_client_playground/forms.py:1105
 msgid "A JSON object, added to the claims above."
 msgstr "Un objet JSON, ajouté aux claims ci-dessus."
 
-#: src/auth_client_playground/forms.py:1110
+#: src/auth_client_playground/forms.py:1113
 #: src/auth_client_playground/templates/_grant_jwt_bearer.html:6
 msgid "Assertion"
 msgstr "Assertion"
 
-#: src/auth_client_playground/forms.py:1134
+#: src/auth_client_playground/forms.py:1137
 msgid "This client cannot sign the assertion this way."
 msgstr "Ce client ne peut pas signer l'assertion de cette façon."
 
-#: src/auth_client_playground/forms.py:1138
+#: src/auth_client_playground/forms.py:1141
 msgid "Paste the assertion."
 msgstr "Collez l'assertion."
 
-#: src/auth_client_playground/forms.py:1142
+#: src/auth_client_playground/forms.py:1145
 msgid "Enter who the tokens are for."
 msgstr "Indiquez à qui sont destinés les jetons."
 
-#: src/auth_client_playground/forms.py:1146
+#: src/auth_client_playground/forms.py:1149
 msgid "Enter who issues the assertion."
 msgstr "Indiquez qui émet l'assertion."
 
-#: src/auth_client_playground/forms.py:1154
+#: src/auth_client_playground/forms.py:1157
 msgid "Enter a number of seconds, 1 or more."
 msgstr "Saisissez un nombre de secondes, 1 ou plus."
 
-#: src/auth_client_playground/forms.py:1162
+#: src/auth_client_playground/forms.py:1165
 msgid "The extra claims must be a JSON object."
 msgstr "Les claims supplémentaires doivent être un objet JSON."
 
-#: src/auth_client_playground/forms.py:1165
+#: src/auth_client_playground/forms.py:1168
 #, python-brace-format
 msgid "The form already sets these claims: {claims}."
 msgstr "Le formulaire fixe déjà ces claims : {claims}."
 
-#: src/auth_client_playground/forms.py:1178
+#: src/auth_client_playground/forms.py:1181
 msgid "ID token hint:"
 msgstr "Indice de jeton d'identité :"
 
-#: src/auth_client_playground/forms.py:1180
+#: src/auth_client_playground/forms.py:1183
 msgid "The ID token from the sign-in. It tells the provider which session to end."
 msgstr ""
 "Le jeton d'identité de la connexion. Il indique au fournisseur quelle "
 "session terminer."
 
-#: src/auth_client_playground/forms.py:1186
+#: src/auth_client_playground/forms.py:1189
 msgid "The ID of the client."
 msgstr "L'ID du client."
 
-#: src/auth_client_playground/forms.py:1190
+#: src/auth_client_playground/forms.py:1193
 msgid "Post-logout redirect URI:"
 msgstr "URI de redirection après déconnexion :"
 
-#: src/auth_client_playground/forms.py:1191
+#: src/auth_client_playground/forms.py:1194
 msgid "Where the provider sends the browser after the logout."
 msgstr "Où le fournisseur renvoie le navigateur après la déconnexion."
 
-#: src/auth_client_playground/forms.py:1195
+#: src/auth_client_playground/forms.py:1198
 msgid "Logout hint:"
 msgstr "Indice de déconnexion :"
 
-#: src/auth_client_playground/forms.py:1196
+#: src/auth_client_playground/forms.py:1199
 msgid "Which user to log out, when the ID token hint is empty."
 msgstr "Quel utilisateur déconnecter, quand l'indice de jeton d'identité est vide."
 
-#: src/auth_client_playground/forms.py:1202
+#: src/auth_client_playground/forms.py:1205
 msgid "Preferred language for the logout UI."
 msgstr "Langue préférée pour l'interface de déconnexion."
 
-#: src/auth_client_playground/forms.py:1206
+#: src/auth_client_playground/forms.py:1209
 msgid "Logout request"
 msgstr "Requête de déconnexion"
 
-#: src/auth_client_playground/forms.py:1209
+#: src/auth_client_playground/forms.py:1212
 msgid "Log out at the provider"
 msgstr "Se déconnecter chez le fournisseur"
 
@@ -938,7 +938,7 @@ msgstr "La requête de jetons a échoué : {error}"
 
 #: src/auth_client_playground/oauth.py:681
 #: src/auth_client_playground/oauth.py:717
-#: src/auth_client_playground/oauth.py:816
+#: src/auth_client_playground/oauth.py:818
 #, python-brace-format
 msgid "The tokens are not kept. {reason}"
 msgstr "Les jetons ne sont pas conservés. {reason}"
@@ -953,53 +953,53 @@ msgstr "L'assertion n'a pas pu être signée : {error}"
 msgid "Tokens obtained for {subject}."
 msgstr "Jetons obtenus pour {subject}."
 
-#: src/auth_client_playground/oauth.py:750
+#: src/auth_client_playground/oauth.py:752
 #, python-brace-format
 msgid "The signing keys of the provider could not be fetched: {error}"
 msgstr ""
 "Les clés de signature du fournisseur n'ont pas pu être récupérées : "
 "{error}"
 
-#: src/auth_client_playground/oauth.py:753
-#: src/auth_client_playground/oauth.py:788
+#: src/auth_client_playground/oauth.py:755
+#: src/auth_client_playground/oauth.py:790
 #, python-brace-format
 msgid "The ID token is not valid: {error}"
 msgstr "Le jeton d'identité n'est pas valide : {error}"
 
-#: src/auth_client_playground/oauth.py:800
+#: src/auth_client_playground/oauth.py:802
 #, python-brace-format
 msgid "An error happened during login: {error}"
 msgstr "Une erreur s'est produite lors de la connexion : {error}"
 
-#: src/auth_client_playground/oauth.py:839
+#: src/auth_client_playground/oauth.py:841
 msgid "The tokens were forgotten"
 msgstr "Les jetons ont été oubliés"
 
-#: src/auth_client_playground/oauth.py:841
+#: src/auth_client_playground/oauth.py:843
 msgid "You have been logged out"
 msgstr "Vous avez été déconnecté"
 
-#: src/auth_client_playground/oauth.py:886
+#: src/auth_client_playground/oauth.py:888
 #, python-brace-format
 msgid "The logout response is not valid: {error}."
 msgstr "La réponse de déconnexion n'est pas valide : {error}."
 
-#: src/auth_client_playground/oauth.py:893
+#: src/auth_client_playground/oauth.py:895
 #, python-brace-format
 msgid "The logout response is not valid: {error}. You are still logged in here."
 msgstr ""
 "La réponse de déconnexion n'est pas valide : {error}. Vous êtes toujours "
 "connecté ici."
 
-#: src/auth_client_playground/oauth.py:901
+#: src/auth_client_playground/oauth.py:903
 msgid "You have been logged out from the server"
 msgstr "Vous avez été déconnecté du serveur"
 
-#: src/auth_client_playground/oauth.py:916
+#: src/auth_client_playground/oauth.py:918
 msgid "No refresh token available"
 msgstr "Aucun jeton de rafraîchissement disponible"
 
-#: src/auth_client_playground/oauth.py:930
+#: src/auth_client_playground/oauth.py:932
 #, python-brace-format
 msgid ""
 "The refresh response is rejected and the previous tokens are kept. If the"
@@ -1009,36 +1009,36 @@ msgstr ""
 "conservés. Si le fournisseur renouvelle les jetons de rafraîchissement à "
 "chaque usage, reconnectez-vous. {reason}"
 
-#: src/auth_client_playground/oauth.py:940
+#: src/auth_client_playground/oauth.py:942
 msgid "Token successfully refreshed"
 msgstr "Jeton rafraîchi avec succès"
 
-#: src/auth_client_playground/oauth.py:979
+#: src/auth_client_playground/oauth.py:981
 msgid "No access token available"
 msgstr "Aucun jeton d'accès disponible"
 
-#: src/auth_client_playground/oauth.py:983
+#: src/auth_client_playground/oauth.py:985
 msgid "These tokens are not tied to a user."
 msgstr "Ces jetons ne sont liés à aucun utilisateur."
 
-#: src/auth_client_playground/oauth.py:988
+#: src/auth_client_playground/oauth.py:990
 msgid "The provider has no UserInfo endpoint."
 msgstr "Le fournisseur n'a pas d'endpoint UserInfo."
 
-#: src/auth_client_playground/oauth.py:999
+#: src/auth_client_playground/oauth.py:1001
 msgid "The response is not JSON."
 msgstr "La réponse n'est pas du JSON."
 
-#: src/auth_client_playground/oauth.py:1003
+#: src/auth_client_playground/oauth.py:1005
 #, python-brace-format
 msgid "The signed response is not valid: {error}"
 msgstr "La réponse signée n'est pas valide : {error}"
 
-#: src/auth_client_playground/oauth.py:1005
+#: src/auth_client_playground/oauth.py:1007
 msgid "The response is not a JSON object."
 msgstr "La réponse n'est pas un objet JSON."
 
-#: src/auth_client_playground/oauth.py:1017
+#: src/auth_client_playground/oauth.py:1019
 #, python-brace-format
 msgid "An error happened during the UserInfo request: {error}"
 msgstr "Une erreur s'est produite lors de la requête UserInfo : {error}"

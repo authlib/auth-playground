@@ -1,0 +1,2133 @@
+# Spanish translations for PROJECT.
+# Copyright (C) 2026 Yaal Coop
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-08 14:36+0100\n"
+"PO-Revision-Date: 2026-07-06 23:01+0000\n"
+"Last-Translator: fsadfsdfs <iv9v7t65@rf5tgy6ju7.anonaddy.com>\n"
+"Language: es\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/auth-"
+"playground/auth-playground/es/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: src/auth_client_playground/__init__.py:287
+#, python-format
+msgid "This request should be sent to %(server_name)s"
+msgstr ""
+
+#: src/auth_client_playground/client_key.py:76
+msgid "This is a public key. Paste the private key."
+msgstr ""
+
+#: src/auth_client_playground/client_key.py:87
+msgid "This key is not meant for signing."
+msgstr ""
+
+#: src/auth_client_playground/client_key.py:92
+#, python-brace-format
+msgid "The playground cannot sign with this key for {alg}."
+msgstr ""
+
+#: src/auth_client_playground/client_key.py:96
+msgid "The playground cannot sign with this key."
+msgstr ""
+
+#: src/auth_client_playground/client_key.py:105
+msgid "This JWK is not valid JSON."
+msgstr ""
+
+#: src/auth_client_playground/client_key.py:108
+msgid "The JWK must be an RSA, EC or OKP key."
+msgstr ""
+
+#: src/auth_client_playground/client_key.py:114
+#, python-brace-format
+msgid "This JWK is not valid: {error}"
+msgstr ""
+
+#: src/auth_client_playground/client_key.py:123
+msgid "This is not an RSA, EC or Ed25519 key in PEM format."
+msgstr ""
+
+#: src/auth_client_playground/endpoints.py:91
+msgid "The server metadata has no issuer."
+msgstr ""
+
+#: src/auth_client_playground/endpoints.py:94
+#, python-brace-format
+msgid ""
+"The issuer of the server metadata is {issuer}, not the URL you entered. A"
+" server must not use the issuer of another one."
+msgstr ""
+
+#: src/auth_client_playground/endpoints.py:98
+msgid "Cannot connect to the server. Please check the URL."
+msgstr "No se puede conectar con el servidor. Por favor verifique la URL."
+
+#: src/auth_client_playground/endpoints.py:100
+msgid "Connection timeout. The server is not responding."
+msgstr "Tiempo de espera de conexión. El servidor no responde."
+
+#: src/auth_client_playground/endpoints.py:104
+msgid ""
+"This server does not support OIDC Discovery or OAuth 2.0 Authorization "
+"Server Metadata"
+msgstr ""
+"Este servidor no admite metadatos del servidor de autorización OIDC "
+"Discovery ni OAuth 2.0"
+
+#: src/auth_client_playground/endpoints.py:106
+#, python-brace-format
+msgid "Server returned an error: HTTP {status_code}"
+msgstr "El servidor devolvió un error: HTTP {status_code}"
+
+#: src/auth_client_playground/endpoints.py:110
+msgid "Invalid response from server"
+msgstr "Respuesta inválida del servidor"
+
+#: src/auth_client_playground/endpoints.py:112
+msgid "Failed to connect to the server. Please check the URL."
+msgstr "No se pudo conectar con el servidor. Por favor verifique la URL."
+
+#: src/auth_client_playground/endpoints.py:114
+msgid "Cannot load the server metadata."
+msgstr ""
+
+#: src/auth_client_playground/endpoints.py:196
+msgid "A provider is already set. Change it to use another one."
+msgstr ""
+
+#: src/auth_client_playground/endpoints.py:244
+#: src/auth_client_playground/endpoints.py:345
+#: src/auth_client_playground/oauth.py:168
+#: src/auth_client_playground/oauth.py:372
+#: src/auth_client_playground/oauth.py:637
+#: src/auth_client_playground/oauth.py:837
+#: src/auth_client_playground/oauth.py:913
+#: src/auth_client_playground/oauth.py:977
+msgid "Invalid request"
+msgstr "Solicitud inválida"
+
+#: src/auth_client_playground/endpoints.py:314
+#: src/auth_client_playground/oauth.py:157
+msgid "A client is already set. Change it to use another one."
+msgstr ""
+
+#: src/auth_client_playground/endpoints.py:394
+msgid "No server configured"
+msgstr "Ningún servidor configurado"
+
+#: src/auth_client_playground/forms.py:180
+#: src/auth_client_playground/forms.py:191
+msgid "Default"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:181
+msgid "None - No UI"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:182
+msgid "Login - Authentication page"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:183
+msgid "Consent - Consent page"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:184
+msgid "Select account - Account selection page"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:185
+msgid "Create - Registration page"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:219
+msgid "Renew tokens"
+msgstr "Renovar tokens"
+
+#: src/auth_client_playground/forms.py:225
+msgid "Get user info"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:241
+msgid "URL must start with http:// or https://"
+msgstr "La URL debe comenzar con http:// o https://"
+
+#: src/auth_client_playground/forms.py:254
+msgid ""
+"HTTP is only allowed for localhost or in debug/testing mode. Use HTTPS in"
+" production."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:263
+msgid "Provider URL:"
+msgstr "URL del proveedor:"
+
+#: src/auth_client_playground/forms.py:265
+msgid "Provider URL is required"
+msgstr "Se requiere la URL del proveedor"
+
+#: src/auth_client_playground/forms.py:274
+#: src/auth_client_playground/templates/form_post_relay.html:21
+msgid "Continue"
+msgstr "Continuar"
+
+#: src/auth_client_playground/forms.py:281
+#, python-brace-format
+msgid "{value} (not advertised)"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:346
+#: src/auth_client_playground/templates/configure_client.html:56
+msgid "JSON, not signed"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:348
+#, python-brace-format
+msgid "Signed with {alg}"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:357
+#: src/auth_client_playground/templates/configure_client.html:51
+msgid "UserInfo response:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:360
+msgid "A signed response is a JWT, and Authlib checks its signature."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:421
+msgid "Client key:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:423
+msgid "Generate a key"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:424
+msgid "Import a key"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:428
+msgid "The client signs its token requests with this key."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:431
+msgid "Private key:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:434
+msgid "PEM or JWK: RSA, EC or Ed25519. Kept in your session, never shown again."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:444
+msgid "Key ID (kid):"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:447
+msgid ""
+"Sent in the assertion header. Leave empty to use the key thumbprint (RFC "
+"7638)."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:452
+msgid "Signing algorithm:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:455
+msgid "From token_endpoint_auth_signing_alg_values_supported."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:459
+msgid "Generate another key"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:546
+msgid "Paste the private key of the client."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:557
+#: src/auth_client_playground/forms.py:1188
+#: src/auth_client_playground/templates/configure_client.html:37
+msgid "Client ID:"
+msgstr "ID del cliente:"
+
+#: src/auth_client_playground/forms.py:559
+msgid "Client ID is required"
+msgstr "Se requiere ID del cliente"
+
+#: src/auth_client_playground/forms.py:563
+msgid "Client ID must be between 1 and 255 characters"
+msgstr "El ID del cliente debe tener entre 1 y 255 caracteres"
+
+#: src/auth_client_playground/forms.py:572
+#: src/auth_client_playground/forms.py:633
+#: src/auth_client_playground/templates/configure_client.html:41
+msgid "Token endpoint authentication:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:575
+msgid "How the client proves its identity to the token endpoint."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:579
+msgid "Client secret:"
+msgstr "Secreto del cliente:"
+
+#: src/auth_client_playground/forms.py:580
+msgid "Leave empty for a public client."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:592
+msgid "Complete configuration"
+msgstr "Configuración completa"
+
+#: src/auth_client_playground/forms.py:611
+msgid "This authentication method needs a client secret."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:617
+msgid "A public client has no secret. Leave the secret empty."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:625
+msgid "Client type:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:627
+msgid "Confidential, with a secret or a key"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:628
+msgid "Public, without a secret, with PKCE"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:636
+msgid "A public client uses none."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:650
+msgid "Public key sent to the provider:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:652
+msgid "jwks: the key goes in the registration request"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:656
+msgid ""
+"jwks_uri: the provider downloads the key from the playground, which must "
+"be reachable from the provider"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:668
+msgid "Grant types to register:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:676
+msgid "Initial access token:"
+msgstr "Token de acceso inicial:"
+
+#: src/auth_client_playground/forms.py:679
+msgid "Leave empty if not required"
+msgstr "Dejar vacío si no es necesario"
+
+#: src/auth_client_playground/forms.py:683
+msgid "Register client"
+msgstr "Registrar cliente"
+
+#: src/auth_client_playground/forms.py:701
+msgid "Choose at least one grant type."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:707
+msgid "Change provider"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:713
+msgid "Unregister client"
+msgstr "Cancelar el registro del cliente"
+
+#: src/auth_client_playground/forms.py:719
+msgid "Log out here"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:725
+msgid "Change client"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:732
+msgid "Disabled"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:747
+msgid "Default (query)"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:802
+msgid "Scopes:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:805
+msgid "Select the scopes to request from the authorization server."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:833
+msgid "Other scopes:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:834
+msgid "Space-separated, sent as they are."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:838
+msgid "Extra parameters:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:839
+msgid "One name=value per line, added to the request as they are."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:852
+#, python-brace-format
+msgid ""
+"Each line must be name=value, with a parameter the playground does not "
+"set itself: {errors}"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:864
+#: src/auth_client_playground/templates/_tokens.html:18
+msgid "PKCE:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:868
+msgid "Sends a code_challenge here, and the code_verifier with the token request."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:874
+msgid "Response mode:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:878
+msgid ""
+"form_post: the provider posts the response to the playground, instead of "
+"putting it in the URL."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:884
+msgid "Prompt:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:886
+msgid "What the provider shows to the user."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:890
+#: src/auth_client_playground/forms.py:1203
+msgid "UI locales:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:893
+msgid "Preferred language for the authentication UI."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:897
+msgid "Max age (seconds):"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:900
+msgid ""
+"Maximum authentication age. 0 forces re-authentication and refreshes "
+"auth_time."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:905
+msgid "ACR values:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:907
+msgid ""
+"Requested authentication context classes, space-separated (step-up "
+"authentication)."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:912
+msgid "Login hint:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:913
+msgid "Identifier to pre-fill on the provider's login screen."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:917
+msgid "Claims (JSON):"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:919
+msgid "Specific claims to request, as an OIDC claims JSON object (advanced)."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:924
+msgid "Authorization request"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:926
+msgid "Sign in"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:938
+msgid "Claims must be a JSON object."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:949
+#: src/auth_client_playground/forms.py:974
+#: src/auth_client_playground/forms.py:1110
+msgid "Token request"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:951
+#: src/auth_client_playground/forms.py:976
+#: src/auth_client_playground/forms.py:1115
+#: src/auth_client_playground/templates/request.html:5
+msgid "Request tokens"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:962
+msgid "Username:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:967
+msgid "Password:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:993
+#, python-brace-format
+msgid "Sign with the client key: {alg}"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:997
+msgid "Sign with the client key: this client has none."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:999
+#, python-brace-format
+msgid "Sign with the client secret: {alg}"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1003
+msgid "Sign with the client secret: this client has none."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1015
+msgid "Paste an assertion issued elsewhere"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1040
+#, python-brace-format
+msgid "{url} (issuer)"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1044
+#, python-brace-format
+msgid "{url} (token endpoint)"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1056
+msgid "Assertion:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1061
+msgid ""
+"A client gets a key with private_key_jwt, and a secret with the other "
+"confidential methods."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1066
+msgid "Assertion (JWT):"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1068
+msgid ""
+"Sent as is. The playground only decodes it, it does not check the "
+"signature."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1079
+msgid "Subject (sub):"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1082
+msgid "Who the tokens are for. Filled with the sub of the signed-in user."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1087
+msgid "Issuer (iss):"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1089
+msgid "The client ID, unless another party issues the assertion."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1092
+msgid "Audience (aud):"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1095
+msgid "Per RFC 10070 §4, both are allowed for a grant."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1098
+msgid "Lifetime (seconds):"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1100
+msgid "From now to exp."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1104
+msgid "Extra claims:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1105
+msgid "A JSON object, added to the claims above."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1113
+#: src/auth_client_playground/templates/_grant_jwt_bearer.html:6
+msgid "Assertion"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1137
+msgid "This client cannot sign the assertion this way."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1141
+msgid "Paste the assertion."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1145
+msgid "Enter who the tokens are for."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1149
+msgid "Enter who issues the assertion."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1157
+msgid "Enter a number of seconds, 1 or more."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1165
+msgid "The extra claims must be a JSON object."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1168
+#, python-brace-format
+msgid "The form already sets these claims: {claims}."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1181
+msgid "ID token hint:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1183
+msgid "The ID token from the sign-in. It tells the provider which session to end."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1189
+msgid "The ID of the client."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1193
+msgid "Post-logout redirect URI:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1194
+msgid "Where the provider sends the browser after the logout."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1198
+msgid "Logout hint:"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1199
+msgid "Which user to log out, when the ID token hint is empty."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1205
+msgid "Preferred language for the logout UI."
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1209
+msgid "Logout request"
+msgstr ""
+
+#: src/auth_client_playground/forms.py:1212
+msgid "Log out at the provider"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:44
+msgid "Redirect"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:46
+msgid ""
+"The user signs in at the provider, which sends them back to the "
+"playground."
+msgstr ""
+
+#: src/auth_client_playground/grants.py:51
+msgid "Direct"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:53
+msgid ""
+"The playground calls the token endpoint itself, without a browser "
+"redirection."
+msgstr ""
+
+#: src/auth_client_playground/grants.py:99
+msgid "Deprecated"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:101
+msgid "Not advertised"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:103
+msgid "Not in the default grant types"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:105
+msgid "Not registered"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:112
+msgid "Authorization code"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:115
+msgid ""
+"The user signs in at the provider, which redirects back with a code. The "
+"playground then exchanges the code for tokens at the token endpoint. "
+"Signing in again updates auth_time, and acr and amr when the provider "
+"issues them."
+msgstr ""
+
+#: src/auth_client_playground/grants.py:131
+msgid "Client credentials"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:134
+msgid ""
+"The client gets tokens for itself, without any user. The playground sends"
+" its credentials to the token endpoint."
+msgstr ""
+
+#: src/auth_client_playground/grants.py:143
+msgid "Password (ROPC)"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:146
+msgid ""
+"The client asks the user for their username and password, and sends them "
+"to the token endpoint. The user does not sign in at the provider: no "
+"session, no second factor, no consent page."
+msgstr ""
+
+#: src/auth_client_playground/grants.py:158
+msgid "JWT bearer"
+msgstr ""
+
+#: src/auth_client_playground/grants.py:161
+msgid ""
+"The client sends a signed JWT that says who the tokens are for. The "
+"provider checks the signature and the claims, then issues tokens for the "
+"subject."
+msgstr ""
+
+#: src/auth_client_playground/grants.py:175
+#: src/auth_client_playground/templates/_tokens.html:279
+msgid "Refresh token"
+msgstr ""
+
+#: src/auth_client_playground/jwt_bearer.py:175
+msgid "This client cannot sign the assertion."
+msgstr ""
+
+#: src/auth_client_playground/jwt_bearer.py:187
+#, python-brace-format
+msgid "Signed with {alg} when the request is sent"
+msgstr ""
+
+#: src/auth_client_playground/jwt_bearer.py:195
+msgid "Decoded, the signature is not checked"
+msgstr ""
+
+#: src/auth_client_playground/jwt_bearer.py:206
+msgid "This is not a JWT the playground can decode. It is sent as is."
+msgstr ""
+
+#: src/auth_client_playground/jwt_bearer.py:242
+#, python-brace-format
+msgid "The assertion expired on {date}. The provider will refuse it."
+msgstr ""
+
+#: src/auth_client_playground/jwt_bearer.py:261
+msgid ""
+"The audience is neither the issuer nor the token endpoint. The provider "
+"will likely refuse the assertion."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:161
+msgid "Dynamic client registration not supported"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:229
+msgid "Invalid JSON response from registration endpoint"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:238
+#, python-brace-format
+msgid "Dynamic client registration failed: {error}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:240
+msgid "Dynamic client registration failed"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:249
+msgid "Invalid response from registration endpoint"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:258
+#, python-brace-format
+msgid ""
+"The server registered the client with the {auth_method} authentication "
+"method, which Auth Client Playground does not support. The client is "
+"still registered on the server."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:271
+#, python-brace-format
+msgid ""
+"The server registered the client without a client secret, but its "
+"authentication method {auth_method} needs one. The client is still "
+"registered on the server."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:283
+msgid ""
+"The server registered the client with the private_key_jwt authentication "
+"method, but the playground has no key for it. The client is still "
+"registered on the server."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:299
+#, python-brace-format
+msgid ""
+"The server registered the client with the {alg} signing algorithm, which "
+"its key cannot use. The client is still registered on the server."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:357
+msgid ""
+"The provider did not register userinfo_signed_response_alg. The UserInfo "
+"response will not be signed."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:379
+msgid "Client registration management credentials not found"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:393
+#, python-brace-format
+msgid "Client unregistration failed: {error}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:397
+msgid "Client unregistration failed"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:401
+msgid "Client successfully unregistered"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:595
+msgid "The provider has no token endpoint."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:606
+#, python-brace-format
+msgid "The token request failed: {error}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:681
+#: src/auth_client_playground/oauth.py:717
+#: src/auth_client_playground/oauth.py:818
+#, python-brace-format
+msgid "The tokens are not kept. {reason}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:705
+#, python-brace-format
+msgid "The assertion could not be signed: {error}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:733
+#, python-brace-format
+msgid "Tokens obtained for {subject}."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:752
+#, python-brace-format
+msgid "The signing keys of the provider could not be fetched: {error}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:755
+#: src/auth_client_playground/oauth.py:790
+#, python-brace-format
+msgid "The ID token is not valid: {error}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:802
+#, python-brace-format
+msgid "An error happened during login: {error}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:841
+msgid "The tokens were forgotten"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:843
+msgid "You have been logged out"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:888
+#, python-brace-format
+msgid "The logout response is not valid: {error}."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:895
+#, python-brace-format
+msgid "The logout response is not valid: {error}. You are still logged in here."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:903
+msgid "You have been logged out from the server"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:918
+msgid "No refresh token available"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:932
+#, python-brace-format
+msgid ""
+"The refresh response is rejected and the previous tokens are kept. If the"
+" provider rotates refresh tokens, sign in again. {reason}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:942
+msgid "Token successfully refreshed"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:981
+msgid "No access token available"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:985
+msgid "These tokens are not tied to a user."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:990
+msgid "The provider has no UserInfo endpoint."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:1001
+msgid "The response is not JSON."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:1005
+#, python-brace-format
+msgid "The signed response is not valid: {error}"
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:1007
+msgid "The response is not a JSON object."
+msgstr ""
+
+#: src/auth_client_playground/oauth.py:1019
+#, python-brace-format
+msgid "An error happened during the UserInfo request: {error}"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:31
+#, python-brace-format
+msgid "Step {number}, done:"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:32
+#, python-brace-format
+msgid "Step {number}:"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:42
+#: src/auth_client_playground/steps.py:51
+#: src/auth_client_playground/templates/_server_tabs.html:3
+#: src/auth_client_playground/templates/configure_server.html:13
+msgid "Provider"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:42
+#: src/auth_client_playground/templates/configure_server.html:33
+#: src/auth_client_playground/templates/server_discover.html:11
+msgid "Choose a provider"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:47
+#, python-brace-format
+msgid "{provider}, set by the environment"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:62
+#: src/auth_client_playground/steps.py:66
+#: src/auth_client_playground/steps.py:76
+#: src/auth_client_playground/templates/configure_client.html:70
+#: src/auth_client_playground/templates/configure_client.html:82
+msgid "Client"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:62
+msgid "Available once the provider is set"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:66
+msgid "Register or enter a client"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:70
+#: src/auth_client_playground/templates/configure_client.html:40
+msgid "Public"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:70
+#: src/auth_client_playground/templates/configure_client.html:40
+msgid "Confidential"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:74
+#, python-brace-format
+msgid "{client}, set by the environment"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:82
+#: src/auth_client_playground/steps.py:86
+#: src/auth_client_playground/steps.py:88
+#: src/auth_client_playground/templates/_grant_authorization_code.html:6
+#: src/auth_client_playground/templates/_grant_client_credentials.html:6
+#: src/auth_client_playground/templates/_grant_jwt_bearer.html:16
+#: src/auth_client_playground/templates/_grant_password.html:11
+msgid "Request"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:82
+msgid "Available once the client is set"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:86
+msgid "Choose a grant type"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:94
+#: src/auth_client_playground/steps.py:98
+#: src/auth_client_playground/steps.py:103
+#: src/auth_client_playground/steps.py:106
+#: src/auth_client_playground/templates/tokens.html:5
+msgid "Tokens"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:94
+msgid "Available once you have tokens"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:98
+msgid "Client tokens"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:103
+#, python-brace-format
+msgid "Signed in as {name}"
+msgstr ""
+
+#: src/auth_client_playground/steps.py:106
+msgid "Tokens obtained"
+msgstr ""
+
+#: src/auth_client_playground/templates/_assertion_preview.html:7
+#: src/auth_client_playground/templates/_request_preview.html:6
+#: src/auth_client_playground/templates/_tokens.html:222
+msgid "Header"
+msgstr ""
+
+#: src/auth_client_playground/templates/_assertion_preview.html:10
+#: src/auth_client_playground/templates/_request_preview.html:9
+#: src/auth_client_playground/templates/_tokens.html:224
+msgid "Claims"
+msgstr ""
+
+#: src/auth_client_playground/templates/_assertion_preview.html:14
+msgid "Dates"
+msgstr ""
+
+#: src/auth_client_playground/templates/_client_key_preview.html:4
+msgid "Sent in the registration request"
+msgstr ""
+
+#: src/auth_client_playground/templates/_client_key_preview.html:5
+#: src/auth_client_playground/templates/_client_key_preview.html:11
+#, python-format
+msgid "%(description)s key, kid %(kid)s."
+msgstr ""
+
+#: src/auth_client_playground/templates/_client_key_preview.html:10
+msgid "Settings to enter at the provider"
+msgstr ""
+
+#: src/auth_client_playground/templates/_client_key_preview.html:12
+msgid "Enter its public key at the provider, then the client ID it gives you."
+msgstr ""
+
+#: src/auth_client_playground/templates/_client_key_preview.html:21
+#: src/auth_client_playground/templates/_client_key_preview.html:27
+#: src/auth_client_playground/templates/_tokens.html:44
+#: src/auth_client_playground/templates/_tokens.html:220
+#: src/auth_client_playground/templates/_tokens.html:254
+#: src/auth_client_playground/templates/_tokens.html:283
+#: src/auth_client_playground/templates/configure_client.html:20
+msgid "Copy"
+msgstr ""
+
+#: src/auth_client_playground/templates/_client_key_preview.html:25
+msgid "Or the public key itself"
+msgstr ""
+
+#: src/auth_client_playground/templates/_client_key_preview.html:31
+msgid "Paste a valid private key to see its public key."
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_authorization_code.html:15
+msgid "Authentication"
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_authorization_code.html:25
+#: src/auth_client_playground/templates/_grant_client_credentials.html:13
+#: src/auth_client_playground/templates/_grant_jwt_bearer.html:23
+#: src/auth_client_playground/templates/_grant_password.html:18
+msgid "Advanced"
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_authorization_code.html:35
+msgid "Sign in again"
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_panel.html:7
+#, python-format
+msgid ""
+"The provider does not advertise the %(grant_type)s grant type. It may "
+"reject the request."
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_panel.html:9
+#, python-format
+msgid ""
+"The metadata of the provider list no grant types, so only the default "
+"ones count as advertised: %(defaults)s (RFC 8414 §2). The provider may "
+"still support the %(grant_type)s grant type."
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_panel.html:16
+#, python-format
+msgid ""
+"This client is not registered for the %(grant_type)s grant type, only for"
+" %(registered)s. The provider will likely reject the request."
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_panel.html:17
+msgid "See the client"
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_panel.html:22
+msgid ""
+"The OAuth 2.0 Security Best Current Practice (RFC 9700) advises against "
+"this grant type, and the OAuth 2.1 draft removes it. Use it only to test "
+"a provider."
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_panel.html:27
+msgid ""
+"This grant type is for confidential clients, and this client is public. "
+"The provider will likely reject the request."
+msgstr ""
+
+#: src/auth_client_playground/templates/_grant_password.html:6
+msgid "User"
+msgstr ""
+
+#: src/auth_client_playground/templates/_rejected_response.html:6
+msgid "Request sent"
+msgstr ""
+
+#: src/auth_client_playground/templates/_rejected_response.html:12
+#: src/auth_client_playground/templates/form_post_relay.html:7
+msgid "Authorization response"
+msgstr ""
+
+#: src/auth_client_playground/templates/_rejected_response.html:14
+msgid "Response of the UserInfo endpoint"
+msgstr ""
+
+#: src/auth_client_playground/templates/_rejected_response.html:16
+msgid "Response of the registration endpoint"
+msgstr ""
+
+#: src/auth_client_playground/templates/_rejected_response.html:18
+msgid "Response of the token endpoint"
+msgstr ""
+
+#: src/auth_client_playground/templates/_request_preview.html:5
+msgid "Client assertion"
+msgstr ""
+
+#: src/auth_client_playground/templates/_request_preview.html:5
+msgid "Signed when the request is sent"
+msgstr ""
+
+#: src/auth_client_playground/templates/_server_tabs.html:4
+msgid "Specifications"
+msgstr ""
+
+#: src/auth_client_playground/templates/_steps.html:4
+msgid "Setup progress"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:5
+msgid "How these tokens were obtained"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:7
+msgid "Grant type:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:10
+msgid "First obtained with:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:14
+msgid "Client authentication:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:22
+msgid "Requested scope:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:26
+msgid "Token endpoint:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:29
+msgid "Obtained at:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:33
+msgid "These tokens are not tied to a user, so there are no user claims to show."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:40
+msgid "ID token & user information"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:41
+msgid "Contains user identity information in JWT format."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:49
+msgid "User claims"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:57
+msgid "User name:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:61
+msgid "Display name:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:65
+msgid "Full name:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:69
+msgid "Given name:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:73
+msgid "Family name:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:77
+msgid "Email:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:81
+msgid "Email verified:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:85
+msgid "Phone:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:89
+msgid "Address:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:101
+msgid "Locale:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:105
+msgid "Timezone:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:109
+msgid "Birthdate:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:113
+msgid "Gender:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:117
+msgid "Website:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:121
+msgid "Groups:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:132
+msgid "Token metadata"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:136
+#: src/auth_client_playground/templates/configure_server.html:16
+msgid "Issuer:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:140
+msgid "Audience:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:152
+msgid "Auth time:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:156
+msgid "Issued at:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:160
+#: src/auth_client_playground/templates/_tokens.html:266
+msgid "Expires at:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:164
+msgid "Nonce:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:168
+msgid "Access token hash:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:172
+msgid "Code hash:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:176
+msgid "Auth context class:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:180
+msgid "Auth methods:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:190
+msgid "Authorized party:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:195
+msgid "<mark>Highlighted</mark>: changes when you sign in again."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:204
+msgid "UserInfo response"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:206
+#, python-format
+msgid "The client expects a response signed with %(alg)s."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:210
+msgid "UserInfo endpoint:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:212
+msgid "Received at:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:216
+msgid "Signed response"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:217
+#, python-format
+msgid "Signed with %(alg)s. Authlib checked the signature, iss, aud and sub."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:219
+msgid "Signed UserInfo response"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:228
+msgid ""
+"The playground sends the access token to the UserInfo endpoint, which "
+"returns the claims of the user."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:246
+msgid "Access token"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:248
+msgid "Used to access protected resources on behalf of the client."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:250
+msgid "Used to access protected resources on behalf of the user."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:258
+msgid "Token type:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:262
+msgid "Expires in:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:263
+#, python-format
+msgid "%(seconds)s seconds"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:270
+msgid "Scope:"
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:280
+msgid "Used to obtain new access tokens without re-authentication."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:294
+msgid "The sign-in claims (auth_time, acr, amr) stay the same."
+msgstr ""
+
+#: src/auth_client_playground/templates/_tokens.html:304
+msgid "Token response"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_dynamic.html:2
+#: src/auth_client_playground/templates/client_dynamic.html:6
+#: src/auth_client_playground/templates/client_dynamic.html:13
+#: src/auth_client_playground/templates/configure_client.html:114
+msgid "Dynamic registration"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_dynamic.html:16
+msgid "This server supports"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_dynamic.html:16
+msgid "dynamic client registration"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_dynamic.html:16
+msgid ""
+"Provide an Initial Access Token if required, then click the button to "
+"automatically register this application."
+msgstr ""
+
+#: src/auth_client_playground/templates/client_dynamic.html:38
+#: src/auth_client_playground/templates/server_discover.html:21
+msgid "What happens next?"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_dynamic.html:41
+#, python-format
+msgid ""
+"A new OAuth client will be created automatically at the %(display_name)s,"
+" with the correct configuration,"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_dynamic.html:44
+msgid ""
+"Client ID, and Secret for a confidential client, will be generated by the"
+" server,"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_dynamic.html:45
+msgid "Configuration will be stored in your session."
+msgstr ""
+
+#: src/auth_client_playground/templates/client_manual.html:2
+#: src/auth_client_playground/templates/client_manual.html:6
+#: src/auth_client_playground/templates/client_manual.html:11
+#: src/auth_client_playground/templates/configure_client.html:123
+msgid "Manual configuration"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_manual.html:14
+#, python-format
+msgid ""
+"Manually register the client at the %(display_name)s, then enter the "
+"client credentials below."
+msgstr ""
+
+#: src/auth_client_playground/templates/client_manual.html:18
+#, python-format
+msgid "%(display_name)s configuration"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_manual.html:19
+#, python-format
+msgid ""
+"When creating your OAuth client at the %(display_name)s, configure these "
+"URIs:"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_manual.html:20
+#: src/auth_client_playground/templates/static-configuration.html:13
+msgid "Redirect URIs"
+msgstr ""
+
+#: src/auth_client_playground/templates/client_manual.html:24
+#: src/auth_client_playground/templates/static-configuration.html:17
+msgid "Post-Logout Redirect URIs"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:8
+msgid "Client key"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:10
+msgid "The client signs its token requests with this key (private_key_jwt)."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:12
+msgid "Key:"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:14
+msgid "Algorithm:"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:18
+msgid "Public key"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:24
+msgid "Download the private key"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:26
+msgid ""
+"To replay requests with curl or another client. Anyone with this file can"
+" act as the client."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:28
+msgid ""
+"The key lives in your session. Forgetting the client, or the end of the "
+"session, deletes it. The jwks_uri then answers 404, and the provider can "
+"no longer check the client."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:33
+msgid "Configure OAuth Client"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:39
+#: src/auth_client_playground/templates/configure_server.html:20
+msgid "Type:"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:44
+msgid "Grant types:"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:54
+#, python-format
+msgid "Signed with %(alg)s"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:60
+msgid "Registration:"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:61
+msgid "Dynamic (RFC 7591), managed with RFC 7592"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:73
+msgid "This client is set via environment variables and cannot be changed."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:86
+msgid ""
+"Change client forgets this client and its tokens here, and keeps it at "
+"the provider. Unregister client also deletes it at the provider."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:88
+msgid "Change client forgets this client and its tokens."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:108
+msgid "Choose a configuration method"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:109
+#, python-format
+msgid ""
+"Register the client of the playground at the %(display_name)s, in one of "
+"these ways:"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:116
+msgid ""
+"The playground asks the provider to create the client (RFC 7591). You "
+"choose the client type and the grant types."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:118
+msgid "Register a client"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:125
+#, python-format
+msgid ""
+"You create the client at the %(display_name)s, then enter its settings "
+"here."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_client.html:127
+msgid "Enter a client"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:5
+msgid "Configure Server"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:23
+msgid "This provider is set via environment variables and cannot be changed."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:25
+msgid "Changing the provider forgets its client and the tokens."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:34
+msgid "Choose how the playground finds its provider."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:39
+#: src/auth_client_playground/templates/server_discover.html:2
+#: src/auth_client_playground/templates/server_discover.html:6
+msgid "Discover a provider"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:41
+msgid ""
+"Enter the URL of the provider. The playground reads its metadata, then "
+"you set up the client here."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:43
+msgid "Enter a URL"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:48
+#: src/auth_client_playground/templates/server_static.html:2
+#: src/auth_client_playground/templates/server_static.html:5
+#: src/auth_client_playground/templates/static-configuration.html:3
+msgid "Static configuration"
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:50
+msgid ""
+"Set the provider and the client with environment variables, then restart "
+"the playground."
+msgstr ""
+
+#: src/auth_client_playground/templates/configure_server.html:52
+msgid "See the variables"
+msgstr ""
+
+#: src/auth_client_playground/templates/form_post_relay.html:19
+msgid ""
+"The provider posted its response from its own site, so the browser did "
+"not send the session cookie of the playground (SameSite=Lax). The "
+"playground posts the response again, this time from its own site."
+msgstr ""
+
+#: src/auth_client_playground/templates/layout.html:18
+msgid "OAuth 2.0 Demonstration Client"
+msgstr ""
+
+#: src/auth_client_playground/templates/layout.html:25
+msgid "Error:"
+msgstr ""
+
+#: src/auth_client_playground/templates/layout.html:25
+msgid "Warning:"
+msgstr ""
+
+#: src/auth_client_playground/templates/layout.html:25
+msgid "Success:"
+msgstr ""
+
+#: src/auth_client_playground/templates/layout.html:25
+msgid "Information:"
+msgstr ""
+
+#: src/auth_client_playground/templates/layout.html:44
+#: src/auth_client_playground/templates/tos.html:3
+#: src/auth_client_playground/templates/tos.html:8
+msgid "Terms of Service"
+msgstr ""
+
+#: src/auth_client_playground/templates/layout.html:46
+#: src/auth_client_playground/templates/policy.html:3
+#: src/auth_client_playground/templates/policy.html:8
+msgid "Privacy Policy"
+msgstr ""
+
+#: src/auth_client_playground/templates/layout.html:48
+msgid "Powered by"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:12
+msgid "Overview"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:14
+msgid ""
+"Auth Client Playground is a <strong>demonstration tool</strong> for "
+"OpenID Connect authentication."
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:21
+msgid "What Data Is Handled"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:23
+msgid ""
+"When you authenticate through Auth Client Playground, the following "
+"information is received from your identity provider:"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:27
+msgid "Access token:"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:27
+msgid "Used to access protected resources"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:28
+msgid "Refresh token:"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:28
+msgid "Used to obtain new access tokens (if provided)"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:29
+msgid "ID token:"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:29
+msgid "Contains your identity information in JWT format"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:30
+msgid "User information:"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:30
+msgid "Profile data such as name, email, phone, address, groups, etc."
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:33
+msgid ""
+"The exact data received depends on the scopes requested and what your "
+"identity provider shares."
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:38
+msgid "How Data Is Stored"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:40
+msgid "All authentication data is stored server-side in memory."
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:43
+msgid "Data is stored in <strong>server memory</strong> (RAM) only"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:44
+msgid ""
+"A secure session cookie is sent to your browser (containing only a "
+"session ID, not the actual data)"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:45
+msgid "No database, files, or permanent storage is used"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:46
+msgid "All session data is lost when the application restarts"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:47
+msgid "Data is cleared when you log out"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:50
+#, python-format
+msgid "Sessions expire after %(timeout)s"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:52
+msgid "Sessions expire when you close your browser"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:59
+msgid "Data Sharing"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:61
+msgid "Auth Client Playground does not:"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:64
+msgid "Share your data with third parties"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:65
+msgid "Send data to external services"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:66
+msgid "Store data permanently"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:67
+msgid "Track your usage"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:68
+msgid "Use analytics or advertising"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:71
+msgid ""
+"The only external communication is with your configured identity provider"
+" for authentication purposes."
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:76
+msgid "Security Considerations"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:78
+msgid "Use only <strong>test accounts</strong>, not real user accounts"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:79
+msgid "Do not use sensitive or production data"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:80
+msgid "Ensure your deployment is properly secured (HTTPS, firewall, etc.)"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:81
+msgid "Change the default"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:81
+msgid "environment variable"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:86
+msgid "Your Rights"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:88
+msgid "You can review the source code to understand data handling"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:89
+msgid "You can modify the application to suit your needs"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:94
+msgid "Identity Provider's Privacy Policy"
+msgstr ""
+
+#: src/auth_client_playground/templates/policy.html:96
+msgid ""
+"Your identity provider may have its own privacy policy regarding the data"
+" they collect and share. Please review their privacy policy for "
+"information about how they handle your data."
+msgstr ""
+
+#: src/auth_client_playground/templates/request.html:9
+msgid "Get tokens"
+msgstr ""
+
+#: src/auth_client_playground/templates/request.html:10
+msgid ""
+"Choose how the client obtains its tokens: for a user who signs in, or for"
+" the client itself."
+msgstr ""
+
+#: src/auth_client_playground/templates/request.html:30
+msgid "It gave the current tokens."
+msgstr ""
+
+#: src/auth_client_playground/templates/request.html:33
+#, python-format
+msgid "Use %(label)s"
+msgstr ""
+
+#: src/auth_client_playground/templates/server_discover.html:14
+msgid ""
+"Enter the URL of your OAuth2 or OpenID Connect provider to validate it "
+"and discover configuration options."
+msgstr ""
+
+#: src/auth_client_playground/templates/server_discover.html:23
+msgid "Auth Client Playground will fetch the server's metadata from"
+msgstr ""
+
+#: src/auth_client_playground/templates/server_discover.html:23
+msgid "or"
+msgstr ""
+
+#: src/auth_client_playground/templates/server_discover.html:24
+msgid ""
+"You then register the client of the playground, dynamically if the "
+"provider supports it, or by hand."
+msgstr ""
+
+#: src/auth_client_playground/templates/specs.html:4
+#: src/auth_client_playground/templates/specs.html:10
+msgid "Server Specifications"
+msgstr ""
+
+#: src/auth_client_playground/templates/specs.html:11
+msgid ""
+"Detected from the server metadata. A provider can support a specification"
+" without advertising it."
+msgstr ""
+
+#: src/auth_client_playground/templates/specs.html:16
+#, python-format
+msgid "Advertised in the metadata (%(count)s)"
+msgstr ""
+
+#: src/auth_client_playground/templates/specs.html:27
+#, python-format
+msgid "Not advertised (%(count)s)"
+msgstr ""
+
+#: src/auth_client_playground/templates/specs.html:38
+#, python-format
+msgid "Not detectable from the metadata (%(count)s)"
+msgstr ""
+
+#: src/auth_client_playground/templates/static-configuration.html:6
+msgid ""
+"If you prefer to configure Auth Client Playground via environment "
+"variables without validating the server first, you can set them directly "
+"and restart the application."
+msgstr ""
+
+#: src/auth_client_playground/templates/static-configuration.html:9
+msgid "Create an OAuth client on your provider"
+msgstr ""
+
+#: src/auth_client_playground/templates/static-configuration.html:11
+msgid "What configuration details do I need?"
+msgstr ""
+
+#: src/auth_client_playground/templates/static-configuration.html:12
+msgid "Configure these URIs in your OAuth client:"
+msgstr ""
+
+#: src/auth_client_playground/templates/static-configuration.html:24
+msgid "Set the following environment variables in a"
+msgstr ""
+
+#: src/auth_client_playground/templates/static-configuration.html:24
+msgid "file or by exporting them in your shell:"
+msgstr ""
+
+#: src/auth_client_playground/templates/static-configuration.html:30
+msgid "Restart the application"
+msgstr ""
+
+#: src/auth_client_playground/templates/tokens.html:10
+msgid "Current tokens"
+msgstr ""
+
+#: src/auth_client_playground/templates/tokens.html:11
+msgid "Logout"
+msgstr ""
+
+#: src/auth_client_playground/templates/tokens.html:19
+msgid "Forget tokens"
+msgstr ""
+
+#: src/auth_client_playground/templates/tokens.html:25
+msgid "Local logout"
+msgstr ""
+
+#: src/auth_client_playground/templates/tokens.html:26
+msgid ""
+"The playground forgets the tokens. You stay signed in at the provider, so"
+" the next sign-in may be silent (SSO)."
+msgstr ""
+
+#: src/auth_client_playground/templates/tokens.html:40
+msgid ""
+"The provider also ends its session, so the next sign-in asks for the "
+"credentials again."
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:12
+msgid "Purpose"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:14
+msgid ""
+"Auth Client Playground is an <strong>educational and demonstration "
+"tool</strong> designed to help developers test OAuth2 and OpenID Connect "
+"(OIDC) authentication flows. It is intended for:"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:18
+msgid "Learning and understanding OAuth 2.0 and OpenID Connect protocols"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:19
+msgid "Testing integration with identity providers"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:20
+msgid "Demonstrating authentication flows in development environments"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:21
+msgid "Debugging OIDC implementations"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:26
+msgid "Open Source Project"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:28
+msgid "Auth Client Playground is an open source project. You are free to:"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:31
+msgid "Use, modify, and distribute the software"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:32
+msgid "Self-host the application"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:33
+msgid "Contribute improvements and bug fixes"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:34
+msgid "Review the source code for security and functionality"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:37
+msgid "Please refer to the LICENSE file in the repository for detailed terms."
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:42
+msgid "User Responsibility"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:44
+msgid "When using Auth Client Playground, you are responsible for:"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:47
+msgid "Using only test accounts and non-sensitive data"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:48
+msgid "Securing your deployment appropriately for your environment"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:49
+msgid "Configuring environment variables correctly"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:50
+msgid "Understanding the security implications of your setup"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:51
+msgid "Complying with your identity provider's terms of service"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:56
+msgid "No Warranty"
+msgstr ""
+
+#: src/auth_client_playground/templates/tos.html:58
+msgid ""
+"This software is provided \"as is\" without warranty of any kind, express"
+" or implied. Use at your own risk."
+msgstr ""
+

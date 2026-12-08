@@ -23,7 +23,7 @@ def test_root_redirects_to_browser_language(unconfigured_app):
 def test_root_redirects_to_default_when_unsupported_language(unconfigured_app):
     """Test that root URL redirects to default language for unsupported browser language."""
     test_client = unconfigured_app.test_client()
-    res = test_client.get("/", headers={"Accept-Language": "de,es;q=0.5"})
+    res = test_client.get("/", headers={"Accept-Language": "de,it;q=0.5"})
     assert res.status_code == 302
     assert res.location.startswith("/en/")
 
