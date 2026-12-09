@@ -30,10 +30,12 @@ uvx auth-client-playground
 
 ### Using Docker
 
-Run the pre-built image from GitHub Container Registry:
+Run the pre-built image from GitHub Container Registry.
+Pick a version among the [published tags](https://github.com/authlib/auth-client-playground/pkgs/container/auth-client-playground).
+The `latest` tag only points to stable versions.
 
 ```bash
-docker run -p 4000:4000 -e SECRET_KEY="your-secret-key" ghcr.io/authlib/auth-client-playground:latest
+docker run -p 4000:4000 -e SECRET_KEY="your-secret-key" ghcr.io/authlib/auth-client-playground:<version>
 ```
 
 Or build locally:
