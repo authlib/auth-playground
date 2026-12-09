@@ -43,6 +43,7 @@ import auth_client_playground
 from auth_client_playground.authorization import PKCE_METHODS
 from auth_client_playground.authorization import RESERVED_PARAMS
 from auth_client_playground.authorization import authorization_preview
+from auth_client_playground.authorization import client_scope
 from auth_client_playground.authorization import parse_extra_params
 from auth_client_playground.client_auth import CONFIDENTIAL_METHODS
 from auth_client_playground.client_auth import KEY_METHOD
@@ -160,18 +161,15 @@ class BaseForm(HtmxFlaskForm):
 
 
 def get_scopes_choices():
-    """Get scopes choices from server metadata."""
-    if g.server_config and g.server_config.metadata:
-        scopes_supported = g.server_config.metadata.get("scopes_supported", [])
-        return [(scope, scope) for scope in scopes_supported]
-    return []
+    """Return the supported scopes, then the registered scopes the server does not list."""
+    scopes = server_metadata().get("scopes_supported", [])
+    scopes = dict.fromkeys([*scopes, *client_scope().split()])
+    return [(scope, scope) for scope in scopes]
 
 
 def get_scopes_default():
-    """Get default scopes (all supported scopes)."""
-    if g.server_config and g.server_config.metadata:
-        return g.server_config.metadata.get("scopes_supported", [])
-    return []
+    """Return the scopes of the registered client, or else all the supported scopes."""
+    return client_scope().split() or server_metadata().get("scopes_supported", [])
 
 
 def get_prompt_choices():

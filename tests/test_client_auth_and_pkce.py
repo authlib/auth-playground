@@ -7,7 +7,6 @@ import pytest
 from authlib.oauth2.rfc7636 import create_s256_code_challenge
 from flask import g
 
-from auth_client_playground.authorization import DEFAULT_SCOPE
 from auth_client_playground.authorization import parse_extra_params
 from auth_client_playground.forms import DynamicRegistrationForm
 from auth_client_playground.forms import disable_for_public_client
@@ -373,8 +372,10 @@ def test_preview_lists_repeated_extra_params(unconfigured_test_client, csrf_toke
     assert "resource=https://b.example" in res.text
 
 
-def test_authorize_without_scope_sends_the_default_scope(unconfigured_testapp):
-    """Test the default scope is sent and shown when no scope is chosen."""
+def test_authorize_without_scope_sends_the_supported_default_scopes(
+    unconfigured_testapp,
+):
+    """Test the default scopes that the server supports are sent when none is chosen."""
     server_session(unconfigured_testapp, {"client_id": "c", "client_secret": "s"})
     page = unconfigured_testapp.get("/en/request/authorization_code")
     form = page.forms["auth-params-form"]
@@ -382,7 +383,36 @@ def test_authorize_without_scope_sends_the_default_scope(unconfigured_testapp):
         checkbox.checked = False
     res = form.submit("sign_in")
 
-    assert authorization_query(res)["scope"] == [DEFAULT_SCOPE]
+    assert authorization_query(res)["scope"] == ["openid profile"]
+
+
+def test_authorize_without_any_supported_default_scope_sends_no_scope(
+    unconfigured_testapp,
+):
+    """Test no scope is shown nor sent when the server supports no default scope."""
+    server_session(unconfigured_testapp, {"client_id": "c", "client_secret": "s"})
+    with unconfigured_testapp.session_transaction() as sess:
+        sess["server_metadata"] = {**METADATA, "scopes_supported": ["offline_access"]}
+    page = unconfigured_testapp.get("/en/request/authorization_code")
+    form = page.forms["auth-params-form"]
+    for checkbox in form.fields["scopes"]:
+        checkbox.checked = False
+
+    preview = unconfigured_testapp.post(
+        form.action,
+        form.submit_fields(),
+        headers={
+            "HX-Request": "true",
+            "HX-Source": "article#preview",
+            "HX-Target": "article#preview",
+        },
+    )
+    query = authorization_query(form.submit("sign_in"))
+
+    assert "response_type=code" in preview.text
+    assert "scope=" not in preview.text
+    assert query["client_id"] == ["c"]
+    assert "scope" not in query
 
 
 @pytest.mark.parametrize("name", ["url", "uri", "code_verifier"])

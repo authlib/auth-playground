@@ -9,10 +9,12 @@ import auth_client_playground
 from auth_client_playground.preview import GENERATED
 from auth_client_playground.preview import RequestPreview
 from auth_client_playground.session import server_metadata
+from auth_client_playground.specs import ServerSpecs
 
 PKCE_METHODS = ("S256", "plain")
 
-# Sent when the form requests no scope.
+# Asked for at dynamic registration, and when the form requests no scope,
+# if the server supports them.
 DEFAULT_SCOPE = "openid profile email phone address groups"
 
 # Parameters the playground sets itself, from the form or from the protocol.
@@ -79,12 +81,35 @@ def requested_scope(form):
     return " ".join(dict.fromkeys(scopes))
 
 
+def client_scope():
+    """Return the scopes registered for the client, or an empty string."""
+    return auth_client_playground.get_oauth_config(current_app).get("scope", "")
+
+
+def default_scope():
+    """Return the default scopes that the server supports.
+
+    All the default scopes are kept when the server does not publish its scopes.
+    """
+    metadata = server_metadata()
+    supported = metadata.get("scopes_supported")
+    if supported is None:
+        return DEFAULT_SCOPE
+    # Per OpenID Connect Discovery §3, an OP supports openid even when it does
+    # not list it.
+    if ServerSpecs(metadata).oidc_core:
+        supported = [*supported, "openid"]
+    return " ".join(scope for scope in DEFAULT_SCOPE.split() if scope in supported)
+
+
 def authorization_params(form):
     """Return the parameters the form adds to the authorization request.
 
     A name given on several extra parameter lines gets a list of values.
     """
-    params = {"scope": requested_scope(form) or DEFAULT_SCOPE}
+    params = {}
+    if scope := requested_scope(form) or client_scope() or default_scope():
+        params["scope"] = scope
 
     for name in (
         "response_mode",
@@ -147,7 +172,7 @@ def preview_params(form):
         **authorization_params(form),
         "state": GENERATED,
     }
-    if "openid" in params["scope"].split():
+    if "openid" in params.get("scope", "").split():
         params["nonce"] = GENERATED
 
     if form.pkce.data:

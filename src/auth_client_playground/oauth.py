@@ -27,6 +27,7 @@ from joserfc.errors import JoseError
 
 import auth_client_playground
 from auth_client_playground.authorization import authorization_params
+from auth_client_playground.authorization import default_scope
 from auth_client_playground.authorization import new_code_verifier
 from auth_client_playground.authorization import pkce_params
 from auth_client_playground.authorization import requested_scope
@@ -188,12 +189,14 @@ def client_dynamic_registration():
         if "authorization_code" in form.grant_types.data
         else [],
         "token_endpoint_auth_method": requested_auth_method,
-        "scope": "openid profile email phone address groups",
         "tos_uri": url_for("routes.tos", _external=True),
         "policy_uri": url_for("routes.policy", _external=True),
         "software_id": get_software_id(),
         "software_version": get_software_version(),
     }
+
+    if scope := default_scope():
+        registration_data["scope"] = scope
 
     if client_key:
         registration_data["token_endpoint_auth_signing_alg"] = signing_alg
@@ -314,6 +317,7 @@ def client_dynamic_registration():
         signing_alg=signing_alg if uses_key else None,
         userinfo_alg=registered_userinfo_alg(client_data, userinfo_alg),
         grant_types=response_grant_types(client_data),
+        scope=registered_scope(client_data, registration_data.get("scope")),
     )
 
     if "registration_access_token" in client_data:
@@ -340,6 +344,17 @@ def response_grant_types(client_data):
     if not all(isinstance(grant_type, str) for grant_type in grant_types):
         return None
     return grant_types
+
+
+def registered_scope(client_data, requested):
+    """Return the scopes the provider registered, or the requested ones when it does not say.
+
+    Per RFC 7591 §3.2.1, the provider may register other scopes than the requested ones.
+    """
+    scope = client_data.get("scope")
+    if isinstance(scope, str) and scope:
+        return scope
+    return requested
 
 
 def registered_userinfo_alg(client_data, requested):
@@ -444,7 +459,7 @@ def authorize():
     if request.method == "GET" and "user" in session:
         params["prompt"] = "login"
 
-    pending = {"scope": params["scope"]}
+    pending = {"scope": params.get("scope")}
     if method := form.pkce.data:
         code_verifier = new_code_verifier()
         params.update(pkce_params(method, code_verifier))
@@ -647,7 +662,6 @@ def client_credentials():
         return render_grant_form("client_credentials", form)
 
     scope = requested_scope(form)
-    # An empty scope keeps Authlib from sending the default scope.
     token = fetch_tokens("client_credentials", form, scope=scope)
     if token is None:
         return retry_grant_form("client_credentials", form)

@@ -21,7 +21,6 @@ from flask_session import Session
 from werkzeug.local import LocalProxy
 from werkzeug.middleware.proxy_fix import ProxyFix
 
-from auth_client_playground.authorization import DEFAULT_SCOPE
 from auth_client_playground.client_auth import KEY_METHOD
 from auth_client_playground.client_auth import advertised_signing_algs
 from auth_client_playground.client_auth import default_method
@@ -151,7 +150,6 @@ def setup_oauth(app):
         client_kwargs={
             # Every request of the Authlib client: metadata, token, JWKS, UserInfo.
             "default_timeout": 10,
-            "scope": DEFAULT_SCOPE,
             "token_endpoint_auth_method": config["token_endpoint_auth_method"],
         },
         client_auth_methods=client_auth_methods,
@@ -174,6 +172,7 @@ def setup_oauth_runtime(
     signing_alg=None,
     userinfo_alg=None,
     grant_types=None,
+    scope=None,
 ):
     """Set up OAuth with runtime configuration stored in session.
 
@@ -196,6 +195,8 @@ def setup_oauth_runtime(
         flask_session["oauth_config"]["userinfo_signed_response_alg"] = userinfo_alg
     if grant_types:
         flask_session["oauth_config"]["grant_types"] = grant_types
+    if scope:
+        flask_session["oauth_config"]["scope"] = scope
 
     return setup_oauth(app)
 
